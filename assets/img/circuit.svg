@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" fill="none">
+  <!-- Faint circuit traces behind project-photo placeholders -->
+  <g stroke="#E1D6BF" stroke-width="1.5">
+    <path d="M140 0v30l30 30h60l30-30V0M40 120h60l40 40v140M360 120h-60l-40 40v140M0 210h60l30-30M400 210h-60l-30-30"/>
+  </g>
+  <g fill="#E1D6BF"><circle cx="170" cy="60" r="3"/><circle cx="230" cy="60" r="3"/><circle cx="90" cy="180" r="3"/><circle cx="310" cy="180" r="3"/></g>
+</svg>

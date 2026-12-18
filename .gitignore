@@ -1,0 +1,19 @@
+# Local editor and app settings
+.claude/
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Python
+__pycache__/
+*.pyc
+
+# Internal documents and full-size originals (keep out of the public repo)
+/contents/
+/Logos/
+*.docx
+*.pdf

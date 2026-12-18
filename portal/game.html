@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Weekly game — STREAM Apex Hub</title>
+  <meta name="robots" content="noindex">
+  <link rel="icon" href="../assets/logos/stream.png">
+  <link rel="stylesheet" href="../assets/css/fonts.css">
+  <link rel="stylesheet" href="../assets/css/stream.css">
+  <link rel="stylesheet" href="../assets/css/portal.css">
+</head>
+<body class="portal" data-page="game">
+  <a class="skip-link" href="#main" data-ml="പ്രധാന ഉള്ളടക്കത്തിലേക്ക്">Skip to main content</a>
+  <div class="app">
+    <aside class="sidebar" aria-label="Apex Hub" >
+      <a class="sidebar__brand" href="dashboard.html"><img src="../assets/logos/stream-light.png" alt="" width="101" height="34"><span>Apex Hub</span></a>
+      <nav aria-label="Portal" data-ml-aria-label="പോർട്ടൽ">
+        <ul class="side-nav">
+          <li><a href="dashboard.html"><i data-lucide="layout-dashboard" aria-hidden="true"></i><span data-ml="ഡാഷ്‌ബോർഡ്">Dashboard</span></a></li>
+          <li><a href="course.html"><i data-lucide="book-open" aria-hidden="true"></i><span data-ml="കോഴ്സുകൾ">Courses</span></a></li>
+          <li><a href="game.html" aria-current="page"><i data-lucide="gamepad-2" aria-hidden="true"></i><span data-ml="ഗെയിമുകൾ">Games</span></a></li>
+          <li><a href="leaderboard.html"><i data-lucide="trophy" aria-hidden="true"></i><span data-ml="ലീഡർബോർഡ്">Leaderboard</span></a></li>
+          <li><a href="olympiads.html"><i data-lucide="award" aria-hidden="true"></i><span data-ml="ഒളിമ്പ്യാഡുകൾ">Olympiads</span></a></li>
+        </ul>
+      </nav>
+      <div class="sidebar__foot">
+        <a href="../newsletter.html" data-ml="വാർത്താപത്രിക">Newsletter</a>
+        <a href="../index.html" data-ml="പൊതു വെബ്സൈറ്റ്">Public website</a>
+        <a href="login.html" data-action="logout" data-ml="ലോഗ് ഔട്ട്">Log out</a>
+      </div>
+    </aside>
+
+    <div class="app__main">
+      <header class="topbar">
+        <a class="topbar__brand" href="dashboard.html" aria-label="Apex Hub dashboard"><img src="../assets/logos/stream.png" alt="" width="95" height="32"></a>
+        <p class="topbar__title" data-ml="ആഴ്ചയിലെ ഗെയിം">Weekly game</p>
+        <div class="topbar__actions">
+          <div class="lang-toggle" role="group" aria-label="Language" data-ml-aria-label="ഭാഷ">
+            <button type="button" data-set-lang="en" aria-pressed="true" lang="en">EN</button>
+            <button type="button" data-set-lang="ml" aria-pressed="false" lang="ml">മല</button>
+          </div>
+          <button class="icon-btn" type="button" aria-label="Notifications, 2 new" data-ml-aria-label="അറിയിപ്പുകൾ, 2 പുതിയത്"><i data-lucide="bell" aria-hidden="true"></i><span class="dot" aria-hidden="true"></span></button>
+          <a class="avatar" href="dashboard.html" aria-label="My profile" data-ml-aria-label="എന്റെ പ്രൊഫൈൽ" data-user-initial>S</a>
+        </div>
+      </header>
+      <main id="main" class="page">
+        <div class="page__head">
+          <div>
+            <h1 data-ml="ക്വിക്ക് മാത്സ് — റൗണ്ട് 46">Quick maths, round 46</h1>
+            <p data-ml="10 ചോദ്യങ്ങൾ, 60 സെക്കൻഡ്. ഈ റൗണ്ടിൽ ഒരു അവസരം മാത്രം.">10 questions, 60 seconds. One try this round.</p>
+          </div>
+          <span class="badge badge--yellow"><i data-lucide="clock" aria-hidden="true"></i><span data-ml="റൗണ്ട് 3 ദിവസത്തിൽ അവസാനിക്കും">Round closes in 3 days</span></span>
+        </div>
+
+        <div class="game">
+          <section class="game-stage on-ink" aria-labelledby="stage-title" data-stage>
+            <!-- Start screen -->
+            <div data-screen="start" style="display:grid;gap:24px">
+              <h2 id="stage-title" style="font-size:var(--fs-h2)" data-ml="തയ്യാറാണോ?">Ready?</h2>
+              <ul class="rules">
+                <li><i data-lucide="timer" aria-hidden="true"></i><span data-ml="ടൈമർ 60 സെക്കൻഡിൽ നിന്ന് എണ്ണിത്തുടങ്ങും. അധിക സമയം അനുവദിച്ചവർക്ക് 90 സെക്കൻഡ്.">The timer starts at 60 seconds, or 90 if your teacher has given you extra time.</span></li>
+                <li><i data-lucide="circle-check" aria-hidden="true"></i><span data-ml="ശരിയായ ഓരോ ഉത്തരത്തിനും 10 പോയിന്റ്. തെറ്റിന് പോയിന്റ് കുറയില്ല.">10 points for each right answer. Wrong answers don't cost points.</span></li>
+                <li><i data-lucide="lock" aria-hidden="true"></i><span data-ml="ഒരിക്കൽ തുടങ്ങിയാൽ ഈ റൗണ്ടിലെ നിങ്ങളുടെ ഒരേയൊരു അവസരമാണ്. പേജ് അടച്ചാലും അത് കണക്കാക്കും.">Once you start, this is your one try for the round, even if you leave the page.</span></li>
+              </ul>
+              <label class="extra-time"><input type="checkbox" data-extra-time><span data-ml="എനിക്ക് അധിക സമയം അനുവദിച്ചിട്ടുണ്ട് (90 സെക്കൻഡ്)">My teacher has given me extra time (90 seconds)</span></label>
+              <div class="btn-row"><button class="btn btn--primary" type="button" data-start><i data-lucide="play" aria-hidden="true"></i><span data-ml="തുടങ്ങുക">Start the round</span></button></div>
+            </div>
+
+            <!-- Play screen -->
+            <div data-screen="play" hidden style="display:grid;gap:28px">
+              <div class="game-hud">
+                <div class="timer">
+                  <svg class="timer__ring" viewBox="0 0 56 56" aria-hidden="true"><circle class="track" cx="28" cy="28" r="24"/><circle class="val" cx="28" cy="28" r="24" stroke-dasharray="150.8" stroke-dashoffset="0" data-ring/></svg>
+                  <strong class="tabular" data-time>60</strong><span class="visually-hidden" data-ml="സെക്കൻഡ് ബാക്കി">seconds left</span>
+                </div>
+                <p class="tabular"><span data-ml="ചോദ്യം">Question</span> <strong data-qnum>1</strong>/10</p><p class="tabular"><span data-ml="സ്കോർ">Score</span> <strong data-score>0</strong></p>
+              </div>
+              <p class="puzzle tabular" data-puzzle aria-live="polite">7 × 8 = ?</p>
+              <div class="answers" data-answers role="group" aria-label="Answers" data-ml-aria-label="ഉത്തരങ്ങൾ"></div>
+            </div>
+
+            <!-- Result screen -->
+            <div data-screen="result" hidden style="display:grid;gap:20px">
+              <p data-ml="നിങ്ങളുടെ സ്കോർ">Your score</p>
+              <p class="score-big tabular" data-final>0</p>
+              <p data-result-line></p>
+              <div class="btn-row">
+                <a class="btn btn--primary" href="leaderboard.html"><span data-ml="ലീഡർബോർഡ് കാണുക">See the leaderboard</span></a>
+                <a class="btn btn--secondary" href="dashboard.html"><span data-ml="ഡാഷ്‌ബോർഡിലേക്ക്">Back to dashboard</span></a>
+              </div>
+              <button class="btn btn--ghost" type="button" data-reset style="color:var(--ink-300);justify-self:start"><span data-ml="ഡെമോ: റൗണ്ട് പുനഃസജ്ജമാക്കുക">Demo only: reset this round</span></button>
+            </div>
+          </section>
+
+          <aside class="panel" aria-labelledby="other-h">
+            <h2 id="other-h" style="font-size:1.1rem" data-ml="ഈ മാസത്തെ ഗെയിമുകൾ">This month's games</h2>
+            <ul class="mini-list">
+              <li><strong data-ml="ക്വിക്ക് മാത്സ്">Quick maths</strong><span class="muted small" data-ml="ആഴ്ചതോറും. ഇപ്പോൾ തുറന്നിരിക്കുന്നു">Weekly. Open now</span></li>
+              <li><strong data-ml="വേഡ് ഗസ്">Word guess</strong><span class="muted small" data-ml="മാസാന്തം. 1 ഡിസംബർ തുറക്കും">Monthly. Opens 1 December</span></li>
+              <li><strong data-ml="ലോജിക് ഗ്രിഡ്">Logic grid</strong><span class="muted small" data-ml="മാസാന്തം. 15 ഡിസംബർ തുറക്കും">Monthly. Opens 15 December</span></li>
+            </ul>
+            <p class="muted small" data-ml="സ്കോറുകൾ ഗെയിം കഴിഞ്ഞ ഉടൻ സേവ് ആകും, ലീഡർബോർഡ് പുതുക്കും.">Scores save the moment the game ends, and the leaderboard updates.</p>
+          </aside>
+        </div>
+
+      </main>
+    </div>
+  </div>
+
+  <nav class="bottom-nav" aria-label="Portal" data-ml-aria-label="പോർട്ടൽ">
+      <a href="dashboard.html"><i data-lucide="layout-dashboard" aria-hidden="true"></i><span data-ml="ഹോം">Home</span></a>
+      <a href="course.html"><i data-lucide="book-open" aria-hidden="true"></i><span data-ml="കോഴ്സ്">Courses</span></a>
+      <a href="game.html" aria-current="page"><i data-lucide="gamepad-2" aria-hidden="true"></i><span data-ml="ഗെയിം">Games</span></a>
+      <a href="leaderboard.html"><i data-lucide="trophy" aria-hidden="true"></i><span data-ml="റാങ്ക്">Ranks</span></a>
+      <a href="olympiads.html"><i data-lucide="award" aria-hidden="true"></i><span data-ml="ഒളിമ്പ്യാഡ്">Olympiads</span></a>
+  </nav>
+
+  <script src="../assets/js/icons.js" defer></script>
+  <script src="../assets/js/site.js" defer></script>
+  <script src="../assets/js/portal.js" defer></script>
+</body>
+</html>

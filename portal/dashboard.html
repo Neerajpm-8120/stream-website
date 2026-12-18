@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dashboard — STREAM Apex Hub</title>
+  <meta name="robots" content="noindex">
+  <link rel="icon" href="../assets/logos/stream.png">
+  <link rel="stylesheet" href="../assets/css/fonts.css">
+  <link rel="stylesheet" href="../assets/css/stream.css">
+  <link rel="stylesheet" href="../assets/css/portal.css">
+</head>
+<body class="portal" data-page="dashboard">
+  <a class="skip-link" href="#main" data-ml="പ്രധാന ഉള്ളടക്കത്തിലേക്ക്">Skip to main content</a>
+  <div class="app">
+    <aside class="sidebar" aria-label="Apex Hub" >
+      <a class="sidebar__brand" href="dashboard.html"><img src="../assets/logos/stream-light.png" alt="" width="101" height="34"><span>Apex Hub</span></a>
+      <nav aria-label="Portal" data-ml-aria-label="പോർട്ടൽ">
+        <ul class="side-nav">
+          <li><a href="dashboard.html" aria-current="page"><i data-lucide="layout-dashboard" aria-hidden="true"></i><span data-ml="ഡാഷ്‌ബോർഡ്">Dashboard</span></a></li>
+          <li><a href="course.html"><i data-lucide="book-open" aria-hidden="true"></i><span data-ml="കോഴ്സുകൾ">Courses</span></a></li>
+          <li><a href="game.html"><i data-lucide="gamepad-2" aria-hidden="true"></i><span data-ml="ഗെയിമുകൾ">Games</span></a></li>
+          <li><a href="leaderboard.html"><i data-lucide="trophy" aria-hidden="true"></i><span data-ml="ലീഡർബോർഡ്">Leaderboard</span></a></li>
+          <li><a href="olympiads.html"><i data-lucide="award" aria-hidden="true"></i><span data-ml="ഒളിമ്പ്യാഡുകൾ">Olympiads</span></a></li>
+        </ul>
+      </nav>
+      <div class="sidebar__foot">
+        <a href="../newsletter.html" data-ml="വാർത്താപത്രിക">Newsletter</a>
+        <a href="../index.html" data-ml="പൊതു വെബ്സൈറ്റ്">Public website</a>
+        <a href="login.html" data-action="logout" data-ml="ലോഗ് ഔട്ട്">Log out</a>
+      </div>
+    </aside>
+
+    <div class="app__main">
+      <header class="topbar">
+        <a class="topbar__brand" href="dashboard.html" aria-label="Apex Hub dashboard"><img src="../assets/logos/stream.png" alt="" width="95" height="32"></a>
+        <p class="topbar__title" data-ml="ഡാഷ്‌ബോർഡ്">Dashboard</p>
+        <div class="topbar__actions">
+          <div class="lang-toggle" role="group" aria-label="Language" data-ml-aria-label="ഭാഷ">
+            <button type="button" data-set-lang="en" aria-pressed="true" lang="en">EN</button>
+            <button type="button" data-set-lang="ml" aria-pressed="false" lang="ml">മല</button>
+          </div>
+          <button class="icon-btn" type="button" aria-label="Notifications, 2 new" data-ml-aria-label="അറിയിപ്പുകൾ, 2 പുതിയത്"><i data-lucide="bell" aria-hidden="true"></i><span class="dot" aria-hidden="true"></span></button>
+          <a class="avatar" href="dashboard.html" aria-label="My profile" data-ml-aria-label="എന്റെ പ്രൊഫൈൽ" data-user-initial>S</a>
+        </div>
+      </header>
+      <main id="main" class="page">
+        <p class="sample-note"><i data-lucide="info" aria-hidden="true"></i><span data-ml="ഡെമോ: ഈ പേജിലെ എല്ലാ വിവരങ്ങളും ഉദാഹരണം മാത്രമാണ്.">Demo: everything on this page is sample data.</span></p>
+        <div class="bento">
+          <section class="panel panel--yellow panel--arc b-welcome" aria-labelledby="hi">
+            <div class="welcome">
+              <span class="avatar avatar--lg" aria-hidden="true" data-user-initial>S</span>
+              <div>
+                <h1 id="hi"><span data-ml="ഹായ്,">Hi,</span> <span data-user-name>StarGazer_08</span></h1>
+                <p data-ml="ക്ലാസ് 8, ജി.എച്ച്.എസ്.എസ്. അമ്പലപ്പുഴ">Class 8, GHSS Ambalappuzha</p>
+              </div>
+            </div>
+            <p style="color:var(--ink-700)" data-up-next>Up next: lesson 4 of "Power from the sun". This week's game round closes in 3 days.</p>
+            <div class="btn-row">
+              <a class="btn btn--secondary" href="course.html"><span data-ml="പാഠം തുടരുക">Continue lesson</span></a>
+            </div>
+          </section>
+
+          <section class="panel b-game panel--ink on-ink" aria-labelledby="game-h">
+            <div class="panel__head"><h2 id="game-h" data-ml="ഈ ആഴ്ചയിലെ ഗെയിം">This week's game</h2><i data-lucide="gamepad-2" aria-hidden="true"></i></div>
+            <div>
+              <p class="muted" data-ml="ക്വിക്ക് മാത്സ്, റൗണ്ട് 46">Quick maths, round 46</p>
+              <p class="countdown tabular" aria-hidden="true" data-ml="3 ദിവസം 14 മണിക്കൂർ">3d 14h</p>
+              <p class="muted small"><span class="visually-hidden" data-ml="3 ദിവസം 14 മണിക്കൂർ">3 days 14 hours</span> <span data-ml="കളിക്കാൻ ബാക്കി">left to play</span></p>
+            </div>
+            <a class="btn btn--primary" href="game.html" data-game-cta><i data-lucide="play" aria-hidden="true"></i><span data-ml="കളിക്കുക">Play</span></a>
+          </section>
+
+          <section class="panel b-courses" aria-labelledby="courses-h">
+            <div class="panel__head"><h2 id="courses-h" data-ml="എന്റെ കോഴ്സുകൾ">My courses</h2><a href="course.html" data-ml="എല്ലാം കാണുക">See all</a></div>
+            <ul class="course-list">
+              <li><a class="course-item" href="course.html">
+                <span class="course-item__icon"><img src="../assets/img/ph-science-1.svg" alt=""></span>
+                <div><h3 data-ml="സൂര്യനിൽ നിന്നുള്ള ഊർജം">Power from the sun</h3>
+                <span class="progress"><span class="progress__bar"><span class="progress__fill" style="width:38%" data-course-fill></span></span><span class="progress__label"><span data-course-label>3 of 8 lessons</span><span class="tabular" data-course-pct>38%</span></span></span></div>
+              </a></li>
+              <li><a class="course-item" href="course.html">
+                <span class="course-item__icon"><img src="../assets/img/ph-robotics-5.svg" alt=""></span>
+                <div><h3 data-ml="ആദ്യ റോബോട്ട്">My first robot</h3>
+                <span class="progress"><span class="progress__bar"><span class="progress__fill" style="width:75%"></span></span><span class="progress__label"><span data-ml="8-ൽ 6 പാഠങ്ങൾ">6 of 8 lessons</span><span class="tabular">75%</span></span></span></div>
+              </a></li>
+              <li><a class="course-item" href="course.html">
+                <span class="course-item__icon"><img src="../assets/img/ph-maths-2.svg" alt=""></span>
+                <div><h3 data-ml="നമ്മുടെ ഗ്രാമം അക്കങ്ങളിൽ">Our village in numbers</h3>
+                <span class="progress"><span class="progress__bar"><span class="progress__fill" style="width:100%"></span></span><span class="progress__label"><span><span class="badge badge--success"><i data-lucide="circle-check" aria-hidden="true"></i><span data-ml="പൂർത്തിയായി">Completed</span></span></span><span data-ml="റിപ്പോർട്ട് തയ്യാർ">Report ready</span></span></span></div>
+              </a></li>
+            </ul>
+          </section>
+
+          <section class="panel b-rank" aria-labelledby="rank-h">
+            <div class="panel__head"><h2 id="rank-h" data-ml="എന്റെ റാങ്ക്">My rank</h2><a href="leaderboard.html" data-ml="ബോർഡ്">Board</a></div>
+            <div class="rank-big"><strong class="tabular" data-rank="overall">#14</strong><span class="muted" data-ml="ബി.ആർ.സി.യിൽ, ഈ ആഴ്ച">in my BRC this week</span></div>
+            <dl class="kv">
+              <dt data-ml="ഗെയിമുകൾ">Games</dt><dd class="tabular" data-rank="games">#11</dd>
+              <dt data-ml="കോഴ്സുകൾ">Courses</dt><dd class="tabular" data-rank="courses">#19</dd>
+              <dt data-ml="പോയിന്റുകൾ">Points</dt><dd class="tabular" data-rank-pts>—</dd>
+            </dl>
+          </section>
+
+          <section class="panel b-tokens" aria-labelledby="tok-h">
+            <div class="panel__head"><h2 id="tok-h" data-ml="എന്റെ ടോക്കണുകൾ">My tokens</h2><span class="badge badge--yellow" data-ml="3 നേടി">3 earned</span></div>
+            <ul class="token-shelf">
+              <li class="token-item"><span class="token" aria-hidden="true"><i data-lucide="zap"></i></span><span data-ml="ക്വിക്ക് മാത്സ് വിജയി, സെപ്റ്റംബർ">Quick maths winner, Sept</span></li>
+              <li class="token-item"><span class="token token--teal" aria-hidden="true"><i data-lucide="book-open"></i></span><span data-ml="ആദ്യ കോഴ്സ് പൂർത്തിയാക്കി">First course done</span></li>
+              <li class="token-item"><span class="token token--ink" aria-hidden="true"><i data-lucide="star"></i></span><span data-ml="വേഡ് ഗസ് ടോപ് 10, ഒക്ടോബർ">Word guess top 10, Oct</span></li>
+              <li class="token-item"><span class="token token--empty" aria-hidden="true"><i data-lucide="lock"></i></span><span data-ml="അടുത്ത ടോക്കൺ">Next token</span></li>
+            </ul>
+            <p class="muted small" data-ml="ടോക്കണുകൾ നിങ്ങളുടെ ബി.ആർ.സി.യിൽ വെച്ച് കൈമാറും.">Tokens are handed over at your BRC.</p>
+          </section>
+
+          <section class="panel b-olympiad" aria-labelledby="oly-h">
+            <div class="panel__head"><h2 id="oly-h" data-ml="ഉടൻ അവസാനിക്കുന്നവ">Closing soon</h2><a href="olympiads.html" data-ml="എല്ലാം">All</a></div>
+            <ul class="mini-list" data-closing-soon></ul>
+          </section>
+
+          <section class="panel b-news" aria-labelledby="news-h">
+            <div class="panel__head"><h2 id="news-h" data-ml="പുതിയ വാർത്താപത്രിക">Latest newsletter</h2><a href="../newsletter.html" data-ml="വായിക്കുക">Read</a></div>
+            <p><strong data-ml="നവംബർ 2026: കായലിലെ മാലിന്യം കണ്ടെത്തുന്ന റോബോട്ട്">November 2026: a robot that spots plastic in the backwaters</strong></p>
+            <p class="muted" data-ml="കൂടാതെ: 400 സന്ദർശകരെത്തിയ തുറന്ന ദിനം, ഒക്ടോബറിലെ ലീഡർബോർഡ്, ഈ മാസത്തെ കോഴ്സ്.">Also: a 400-visitor open day, October's leaderboard and the course of the month.</p>
+          </section>
+        </div>
+
+      </main>
+    </div>
+  </div>
+
+  <nav class="bottom-nav" aria-label="Portal" data-ml-aria-label="പോർട്ടൽ">
+      <a href="dashboard.html" aria-current="page"><i data-lucide="layout-dashboard" aria-hidden="true"></i><span data-ml="ഹോം">Home</span></a>
+      <a href="course.html"><i data-lucide="book-open" aria-hidden="true"></i><span data-ml="കോഴ്സ്">Courses</span></a>
+      <a href="game.html"><i data-lucide="gamepad-2" aria-hidden="true"></i><span data-ml="ഗെയിം">Games</span></a>
+      <a href="leaderboard.html"><i data-lucide="trophy" aria-hidden="true"></i><span data-ml="റാങ്ക്">Ranks</span></a>
+      <a href="olympiads.html"><i data-lucide="award" aria-hidden="true"></i><span data-ml="ഒളിമ്പ്യാഡ്">Olympiads</span></a>
+  </nav>
+
+  <script src="../assets/js/icons.js" defer></script>
+  <script src="../assets/js/site.js" defer></script>
+  <script src="../assets/js/portal.js" defer></script>
+</body>
+</html>

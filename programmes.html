@@ -1,0 +1,354 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Programmes — STREAM Apex Hub</title>
+  <meta name="description" content="STREAM Hubs, i-LAB and Creative Corner, the three-stage learning journey, learning opportunities like the Little Researchers Group, and how skills are assessed.">
+  <link rel="icon" href="assets/logos/stream.png">
+  <link rel="stylesheet" href="assets/css/fonts.css">
+  <link rel="stylesheet" href="assets/css/stream.css">
+</head>
+<body>
+  <a class="skip-link" href="#main" data-ml="പ്രധാന ഉള്ളടക്കത്തിലേക്ക്">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="brand" href="index.html" aria-label="STREAM Apex Hub home" data-ml-aria-label="STREAM അപെക്സ് ഹബ് ഹോം">
+        <img src="assets/logos/stream.png" alt="" width="119" height="40">
+      </a>
+      <nav class="nav" id="site-nav" aria-label="Main" data-ml-aria-label="പ്രധാന മെനു">
+        <ul class="nav__list">
+          <li><a class="nav__link" data-nav="about" href="about.html" data-ml="ആമുഖം">About</a></li>
+          <li><a class="nav__link" data-nav="programmes" aria-current="page" href="programmes.html" data-ml="പദ്ധതികൾ">Programmes</a></li>
+          <li><a class="nav__link" data-nav="projects" href="projects.html" data-ml="പ്രോജക്ടുകൾ">Projects</a></li>
+          <li><a class="nav__link" data-nav="hubs" href="hubs.html" data-ml="ഹബ്ബുകൾ">Hubs</a></li>
+          <li><a class="nav__link" data-nav="newsletter" href="newsletter.html" data-ml="വാർത്താപത്രിക">Newsletter</a></li>
+          <li><a class="nav__link" href="#contact" data-ml="ബന്ധപ്പെടുക">Contact</a></li>
+        </ul>
+        <div class="nav__portals">
+          <p data-ml="പോർട്ടലിലേക്ക് ലോഗിൻ">Log in to the portal</p>
+          <ul>
+            <li><a class="btn btn--light" href="portal/login.html?role=student"><span data-ml="വിദ്യാർത്ഥി">Student</span></a></li>
+            <li><a class="btn btn--light" href="portal/login.html?role=teacher"><span data-ml="ടീച്ചർ">Teacher</span></a></li>
+            <li><a class="btn btn--light" href="portal/login.html?role=brc"><span data-ml="ബി.ആർ.സി. എക്സ്പെർട്ട്">BRC expert</span></a></li>
+            <li><a class="btn btn--light" href="portal/login.html?role=admin"><span data-ml="അഡ്മിൻ">Admin</span></a></li>
+          </ul>
+        </div>
+      </nav>
+      <div class="header-actions">
+        <div class="lang-toggle" role="group" aria-label="Language" data-ml-aria-label="ഭാഷ">
+          <i data-lucide="globe" class="lang-toggle__globe" aria-hidden="true"></i>
+          <button type="button" data-set-lang="ml" aria-pressed="false" lang="ml" aria-label="മലയാളം">മല</button>
+          <button type="button" data-set-lang="en" aria-pressed="true" lang="en" aria-label="English">EN</button>
+        </div>
+        <div class="login-menu">
+          <button class="btn btn--dark login-menu__btn" type="button" aria-expanded="false" aria-controls="login-list"><span data-ml="ലോഗിൻ">Login</span><i data-lucide="chevron-down" aria-hidden="true"></i></button>
+          <ul class="login-menu__list" id="login-list" hidden>
+            <li><a href="portal/login.html?role=student"><span class="icon-sq bg-yellow" aria-hidden="true"><i data-lucide="graduation-cap"></i></span><span data-ml="വിദ്യാർത്ഥി ലോഗിൻ">Student login</span></a></li>
+            <li><a href="portal/login.html?role=teacher"><span class="icon-sq bg-teal" aria-hidden="true"><i data-lucide="presentation"></i></span><span data-ml="ടീച്ചർ ലോഗിൻ">Teacher login</span></a></li>
+            <li><a href="portal/login.html?role=brc"><span class="icon-sq bg-orange" aria-hidden="true"><i data-lucide="house"></i></span><span data-ml="ബി.ആർ.സി. എക്സ്പെർട്ട് ലോഗിൻ">BRC expert login</span></a></li>
+            <li><a href="portal/login.html?role=admin"><span class="icon-sq bg-purple" aria-hidden="true"><i data-lucide="shield-check"></i></span><span data-ml="അഡ്മിൻ ലോഗിൻ">Admin login</span></a></li>
+          </ul>
+        </div>
+        <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Menu" data-ml-aria-label="മെനു"><i data-lucide="menu" aria-hidden="true"></i></button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-head net-bg">
+      <div class="container">
+        <ol class="breadcrumb">
+          <li><a href="index.html" data-ml="ഹോം">Home</a></li>
+          <li aria-current="page" data-ml="പദ്ധതികൾ">Programmes</li>
+        </ol>
+        <p class="eyebrow eyebrow--teal" data-ml="പദ്ധതികൾ">Programmes</p>
+        <h1 data-ml="കൈകൊണ്ട് പഠിക്കാനുള്ള ഇടങ്ങൾ.">Places to learn with your hands.</h1>
+        <p class="lede" data-ml="STREAM പഠനം നടക്കുന്നത് ലാബുകളിലാണ്, സ്കൂളുകളിലും ബ്ലോക്ക് റിസോഴ്സ് സെന്ററുകളിലും (ബി.ആർ.സി.). ഓരോ പദ്ധതിക്കും അതിന്റേതായ ശ്രദ്ധാകേന്ദ്രമുണ്ട്; എല്ലാം ചേർന്ന് ക്ലാസ് 5 മുതൽ 12 വരെ ഉൾക്കൊള്ളുന്നു.">STREAM learning happens in labs, in schools and at block resource centres (BRCs). Each programme has its own focus, and together they cover classes 5 to 12.</p>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="prog-title">
+      <div class="container prog-stack">
+        <div class="section-head section-head--split">
+          <div>
+            <p class="eyebrow eyebrow--teal" data-ml="പദ്ധതികൾ">Programmes</p>
+            <h2 id="prog-title" style="margin-top:16px" data-ml="മൂന്ന് പദ്ധതികൾ, ഒരു ആവാസവ്യവസ്ഥ.">Three programmes, one ecosystem.</h2>
+          </div>
+          <p data-ml="യു.പി. ക്ലാസ് മുറി മുതൽ അടുത്തുള്ള ബി.ആർ.സി. ഹബ് വരെ, ഓരോ പദ്ധതിയും വിദ്യാർത്ഥികളെ വ്യത്യസ്ത ഘട്ടത്തിലാണ് കണ്ടുമുട്ടുന്നത്.">Each meets students at a different point, from the upper primary classroom to the BRC hub down the road.</p>
+        </div>
+
+        <div class="prog-panel" id="stream-hubs">
+          <figure class="prog-panel__media">
+            <img src="assets/photos/hub-team-prototype.jpg" alt="Five students gathered round a cardboard prototype with sensors at a block-level innovation hub" data-ml-alt="ബ്ലോക്ക്തല ഇന്നൊവേഷൻ ഹബ്ബിൽ സെൻസറുകൾ ഘടിപ്പിച്ച കാർഡ്ബോർഡ് മാതൃകയ്ക്കു ചുറ്റും അഞ്ച് വിദ്യാർത്ഥികൾ" width="1536" height="1024" loading="lazy" decoding="async">
+            <span class="tag tag--caps bg-yellow" data-ml="STREAM ഹബ്ബുകൾ">STREAM Hubs</span>
+          </figure>
+          <div class="prog-panel__body">
+            <span class="prog-logo"><img src="assets/logos/stream.png" alt="STREAM Ecosystem" width="155" height="52"></span>
+            <p class="eyebrow eyebrow--plain" data-ml="എല്ലാ ബി.ആർ.സി.യിലും · STREAM Ecosystem">At every BRC · STREAM Ecosystem</p>
+            <h3 data-ml="എല്ലാ ബി.ആർ.സി.യിലും പരീക്ഷണ, പ്രോട്ടോടൈപ്പിങ് ലാബുകൾ.">Testing and prototyping labs at every BRC.</h3>
+            <p data-ml="പ്രോട്ടോടൈപ്പ് 3D പ്രിന്റ് ചെയ്യുന്നതു മുതൽ സെൻസർ ഘടിപ്പിക്കുന്നതു വരെ, ഗവേഷണ പ്രോജക്ടുകൾക്കു വേണ്ട ഇടവും ഉപകരണങ്ങളും ഹബ്ബുകൾ നൽകുന്നു. സമീപത്തെ സ്കൂളുകളിലെ വിദ്യാർത്ഥികളും ഇവിടെ പരിശീലനം നേടുന്നു.">Hubs give students the space and equipment for research projects, from 3D printing a prototype to wiring a sensor. Students from nearby schools train here too.</p>
+            <ul class="prog-stats">
+              <li><strong class="tabular">87</strong><span data-ml="ഹബ്ബുകൾ">Hubs</span></li>
+              <li><strong class="tabular">400+</strong><span data-ml="ഓരോന്നിലും ഉപകരണങ്ങൾ">Instruments each</span></li>
+              <li><strong class="tabular">6</strong><span data-ml="ജില്ലകൾ">Districts</span></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="prog-panel" id="i-lab">
+          <figure class="prog-panel__media">
+            <img src="assets/photos/act-electronics.jpg" alt="Students testing a solar panel circuit with a multimeter" data-ml-alt="മൾട്ടിമീറ്റർ ഉപയോഗിച്ച് സോളാർ പാനൽ സർക്യൂട്ട് പരിശോധിക്കുന്ന വിദ്യാർത്ഥികൾ" width="1024" height="1024" loading="lazy" decoding="async">
+            <span class="tag tag--caps bg-teal">iLab</span>
+          </figure>
+          <div class="prog-panel__body">
+            <span class="prog-logo"><img src="assets/logos/i-lab.png" alt="i-LAB: Integrated Learning Atmosphere for Betterness" width="112" height="52"></span>
+            <p class="eyebrow eyebrow--plain" data-ml="യു.പി. സ്കൂളുകളിൽ · സംയോജിത പഠനം">In upper primary schools · Integrated learning</p>
+            <h3 data-ml="ഓരോ ക്ലാസ് മുറിയിലും ഒരു STREAM കിറ്റും ഒരു പ്രോജക്ടും.">A STREAM kit and a project in every classroom.</h3>
+            <p data-ml="Integrated Learning Atmosphere for Betterness എന്ന ഐ-ലാബ്, വിദ്യാർത്ഥികൾക്കുള്ള വർക്ക്ബുക്കും അധ്യാപകർക്കുള്ള കൈപ്പുസ്തകവും ഉപയോഗിച്ച് ഒരു പ്രോജക്ടിനു ചുറ്റും വിഷയങ്ങളെ ഒന്നിപ്പിക്കുന്നു. ഓരോ വിദ്യാർത്ഥിക്കും അതിൽ പങ്കുണ്ട്.">i-LAB, the Integrated Learning Atmosphere for Betterness, brings subjects together around one project, with a student workbook and a teacher handbook, so every student has a part to play.</p>
+            <ul class="prog-stats">
+              <li><strong class="tabular">686</strong><span data-ml="ഐ-ലാബുകൾ">iLabs</span></li>
+              <li><strong class="tabular">5–7</strong><span data-ml="ക്ലാസുകൾ">Classes</span></li>
+              <li><strong class="tabular" data-ml="1.5 ലക്ഷം">1.5 lakh</strong><span data-ml="പഠനക്കിറ്റുകൾ">Learning kits</span></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="prog-panel" id="creative-corner">
+          <figure class="prog-panel__media">
+            <img src="assets/photos/act-robotics.jpg" alt="Students leaning in to work on a robotics build together" data-ml-alt="ഒരുമിച്ച് റോബോട്ടിക്സ് മാതൃക നിർമ്മിക്കുന്ന വിദ്യാർത്ഥികൾ" width="1024" height="1024" loading="lazy" decoding="async">
+            <span class="tag tag--caps bg-purple" data-ml="ക്രിയേറ്റീവ് കോർണർ">Creative Corner</span>
+          </figure>
+          <div class="prog-panel__body">
+            <span class="prog-logo"><img src="assets/logos/creative-corner.png" alt="Creative Corner: Work Integrated Lab" width="110" height="52"></span>
+            <p class="eyebrow eyebrow--plain" data-ml="സ്കൂളുകളിൽ · തൊഴിൽ സംയോജിത പഠനം">In schools · Work-integrated learning</p>
+            <h3 data-ml="ഉപകാരപ്രദമായ വസ്തുക്കൾ നിർമ്മിച്ച് പഠിക്കാം.">Learning by making useful things.</h3>
+            <p data-ml="തൊഴിലുമായി ബന്ധിപ്പിച്ച പഠനലാബ്. യഥാർത്ഥ ഉപകരണങ്ങളും വസ്തുക്കളും ഉപയോഗിച്ച് വിദ്യാർത്ഥികൾ ഉപകാരപ്രദമായ വസ്തുക്കൾ നിർമ്മിക്കുകയും, ആവശ്യം വരുമ്പോൾ അതിന്റെ സിദ്ധാന്തം പഠിക്കുകയും ചെയ്യുന്നു.">A work-integrated lab. Students make useful things with real tools and materials, and learn the theory because they need it.</p>
+            <ul class="prog-stats">
+              <li><strong class="tabular">600+</strong><span data-ml="എൽ.ഇ.ഡി. ക്ലിനിക്കുകൾ">LED Clinics</span></li>
+              <li><strong>STARS</strong><span data-ml="പദ്ധതി">Project</span></li>
+              <li><strong data-ml="സ്കൂൾ">School</strong><span data-ml="തലം">Level</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--soft" aria-labelledby="journey-title">
+      <div class="container">
+        <div class="section-head section-head--split">
+          <div>
+            <p class="eyebrow eyebrow--pink" data-ml="പഠനയാത്ര">Learning journey</p>
+            <h2 id="journey-title" style="margin-top:16px" data-ml="STREAM-നൊപ്പം ഒരു വിദ്യാർത്ഥി വളരുന്നത് ഇങ്ങനെ.">How a student grows with STREAM.</h2>
+          </div>
+          <p data-ml="സ്കൂൾ പാഠ്യപദ്ധതിക്കൊപ്പം മുന്നേറുന്ന ഈ പഠനമാതൃക ഓരോ ക്ലാസിലും ഒരു പടി ഉയരുന്നു.">The learning model runs alongside the school curriculum and climbs with each class.</p>
+        </div>
+        <div class="timeline timeline--3" aria-hidden="true"><span>01</span><span>02</span><span>03</span></div>
+        <ol class="stages stages--3">
+          <li class="stage">
+            <img src="assets/photos/stage-kit.jpg" alt="Four younger students testing a simple circuit with a magnet and a bulb, workbook open" data-ml-alt="വർക്ക്ബുക്ക് തുറന്നുവെച്ച് കാന്തവും ബൾബും ഉപയോഗിച്ച് ലളിതമായ സർക്യൂട്ട് പരീക്ഷിക്കുന്ന നാല് വിദ്യാർത്ഥികൾ" width="1536" height="1024" loading="lazy" decoding="async">
+            <div class="stage__body">
+              <p class="stage__meta"><span data-ml="ഘട്ടം 01 · ക്ലാസ് 5–7">Stage 01 · Classes 5–7</span><span class="dots" aria-hidden="true"><span class="is-on"></span><span></span><span></span></span></p>
+              <h3 data-ml="STREAM കിറ്റിനൊപ്പം പഠിക്കാം.">Learn with the STREAM kit.</h3>
+              <p data-ml="പാഠപുസ്തക ആശയങ്ങളുമായി ചേർത്തൊരുക്കിയ ഇന്റർഡിസിപ്ലിനറി കിറ്റ്: വിദ്യാർത്ഥികൾക്ക് വർക്ക്ബുക്ക്, അധ്യാപകർക്ക് കൈപ്പുസ്തകം, മൊഡ്യൂളുകൾ, വീഡിയോകൾ, പ്രസന്റേഷനുകൾ. ഗവേഷണാഭിരുചിയും ജീവിതനൈപുണികളും വളർത്തുന്നു.">An interdisciplinary kit tied to textbook concepts: a student workbook, a teacher handbook, modules, videos and slides. It builds research aptitude and life skills.</p>
+            </div>
+          </li>
+          <li class="stage">
+            <img src="assets/photos/stage-research.jpg" alt="Two students presenting a water quality monitoring system to a teacher at a science fair" data-ml-alt="ശാസ്ത്രമേളയിൽ ജലഗുണനിലവാര നിരീക്ഷണ സംവിധാനം അധ്യാപകന് മുന്നിൽ അവതരിപ്പിക്കുന്ന രണ്ട് വിദ്യാർത്ഥികൾ" width="1536" height="1024" loading="lazy" decoding="async">
+            <div class="stage__body">
+              <p class="stage__meta"><span data-ml="ഘട്ടം 02 · ക്ലാസ് 8–10">Stage 02 · Classes 8–10</span><span class="dots" aria-hidden="true"><span class="is-on"></span><span class="is-on"></span><span></span></span></p>
+              <h3 data-ml="ഹബ്ബിൽ ഗവേഷണം.">Research at the hub.</h3>
+              <p data-ml="STREAM ഹബ്ബുകളിൽ വിദ്യാർത്ഥികൾ പ്രാദേശിക വിഷയങ്ങളിൽ ഗവേഷണം നടത്തുന്നു. ഡിജിറ്റൽ ഫാബ്രിക്കേഷൻ, റോബോട്ടിക്സ്, വെർച്വൽ റിയാലിറ്റി എന്നിവയിലെ പരിശീലനം നൂതന പ്രോജക്ടുകൾക്ക് വഴിയൊരുക്കുന്നു.">Students research local topics at STREAM Hubs, with training in digital fabrication, robotics and virtual reality for innovative projects.</p>
+            </div>
+          </li>
+          <li class="stage">
+            <img src="assets/photos/hub-team-prototype.jpg" alt="Five students gathered round a cardboard prototype with sensors and wiring at a hub table" data-ml-alt="സെൻസറുകളും വയറിങ്ങുമുള്ള കാർഡ്ബോർഡ് പ്രോട്ടോടൈപ്പിനു ചുറ്റും കൂടിയിരിക്കുന്ന അഞ്ച് വിദ്യാർത്ഥികൾ" width="1536" height="1024" loading="lazy" decoding="async">
+            <div class="stage__body">
+              <p class="stage__meta"><span data-ml="ഘട്ടം 03 · ക്ലാസ് 11–12">Stage 03 · Classes 11–12</span><span class="dots" aria-hidden="true"><span class="is-on"></span><span class="is-on"></span><span class="is-on"></span></span></p>
+              <h3 data-ml="ആശയത്തിൽ നിന്ന് പ്രീ-ഇൻകുബേഷനിലേക്ക്.">From idea to pre-incubation.</h3>
+              <p data-ml="സമാന പദ്ധതികളുമായി സഹകരിച്ച്, വിദ്യാർത്ഥികളുടെ നൂതന ആശയങ്ങളെ പ്രീ-ഇൻകുബേഷൻ ഘട്ടത്തിലേക്ക് ഉയർത്തുന്നു. സംരംഭകത്വ നൈപുണികൾക്കുള്ള പരിശീലനവും മാർഗനിർദേശവും നൽകുന്നു.">Working with similar programmes, students' best ideas move to pre-incubation, with training and guidance in entrepreneurial skills.</p>
+            </div>
+          </li>
+        </ol>      </div>
+    </section>
+
+    <section class="section section--cream" id="opportunities" aria-labelledby="opp-title">
+      <div class="container">
+        <div class="section-head section-head--split">
+          <div>
+            <p class="eyebrow eyebrow--green" data-ml="പഠനാവസരങ്ങൾ">Learning opportunities</p>
+            <h2 id="opp-title" style="margin-top:16px" data-ml="ക്ലാസ് മുറിക്കു പുറത്ത് ഗവേഷകരാകാൻ അഞ്ച് വഴികൾ.">Five ways to become a researcher outside the classroom.</h2>
+          </div>
+          <p data-ml="UP, ഹൈസ്കൂൾ, ഹയർ സെക്കൻഡറി തലങ്ങളിലെ പ്രധാന പ്രവർത്തനങ്ങൾക്കു പുറമേ, കഴിഞ്ഞ രണ്ട് അധ്യയനവർഷങ്ങളിൽ വിദ്യാർത്ഥികൾക്കും അധ്യാപകർക്കുമായി ഒരുക്കിയ പഠനാവസരങ്ങൾ.">On top of the core work in upper primary, high school and higher secondary, these programmes ran over the last two school years for students and teachers alike.</p>
+        </div>
+        <ul class="opp-grid">
+          <li class="opp opp--wide">
+            <span class="tag tag--caps bg-blue" data-ml="കുട്ടി ഗവേഷക കൂട്ടം">Kutti Gaveshaka Kootam</span>
+            <h3 data-ml="ലിറ്റിൽ റിസർച്ചേഴ്സ് ഗ്രൂപ്പ്">Little Researchers Group</h3>
+            <p data-ml="വിദ്യാർത്ഥി ടീമുകൾ ഒരു പ്രാദേശിക സാമൂഹികപ്രശ്നം ഗവേഷണരീതിയിൽ പഠിക്കുന്നു: സർവേ, അഭിമുഖം, സാമ്പിൾ ശേഖരണം, വിശകലനം. വിമർശനാത്മക ചിന്ത, സർഗാത്മക ചിന്ത, ആശയവിനിമയം, സഹകരണം എന്നിവ വളരുന്നു.">Student teams study a local social problem with research methods: surveys, interviews, sampling and analysis. It builds critical and creative thinking, communication and teamwork.</p>
+            <dl class="opp__stats">
+              <div><dt data-ml="പ്രോജക്ടുകൾ">Projects</dt><dd class="tabular">258</dd></div>
+              <div><dt data-ml="വിദ്യാർത്ഥികൾ">Students</dt><dd class="tabular">7,998</dd></div>
+              <div><dt data-ml="അധ്യാപകർ">Teachers</dt><dd class="tabular">1,406</dd></div>
+              <div><dt data-ml="സ്ഥാപനങ്ങൾ">Institutions</dt><dd class="tabular">580</dd></div>
+              <div><dt data-ml="ഗവേഷകർ">Researchers</dt><dd class="tabular">303</dd></div>
+            </dl>
+            <p class="opp__note" data-ml="2025-26, ആറ് ജില്ലകൾ">2025-26, six districts</p>
+          </li>
+          <li class="opp">
+            <span class="tag tag--caps bg-pink" data-ml="തുറന്ന അവതരണം">Open defence</span>
+            <h3 data-ml="കുട്ടി സ്ലാം">Kutti Slam</h3>
+            <p data-ml="സയൻസ് സ്ലാം പോലെ, വിദ്യാർത്ഥികൾക്കായി. ടീമുകൾ തങ്ങളുടെ ഗവേഷണം അധ്യാപകർക്കും രക്ഷിതാക്കൾക്കും പൊതുജനങ്ങൾക്കും മുന്നിൽ അവതരിപ്പിച്ച് പ്രതിരോധിക്കുന്നു.">Like a Science Slam, for students. Teams present and defend their research in front of teachers, parents and the public.</p>
+            <p class="opp__fact"><strong data-ml="സംസ്ഥാന കുട്ടി സ്ലാം">State Kutti Slam</strong> <span data-ml="CUSAT, 2026 ഫെബ്രുവരി 26–27">CUSAT, 26–27 February 2026</span></p>
+          </li>
+          <li class="opp">
+            <span class="tag tag--caps bg-orange" data-ml="ഇന്റേൺഷിപ്പ്">Internship</span>
+            <h3 data-ml="ലിറ്റിൽ എക്സ്പെർട്ട്">Little Expert</h3>
+            <p data-ml="ഓരോ ബി.ആർ.സി.യിൽ നിന്നും 50-ലധികം വിദ്യാർത്ഥികൾ ഹബ്ബിൽ റോബോട്ടിക്സ്, ഇലക്ട്രോണിക്സ്, 3D പ്രിന്റിങ്, വി.ആർ., എഞ്ചിനീയറിങ്, ഗവേഷണം എന്നിവയിൽ പരിശീലനം നേടി, സ്വന്തം സ്കൂളിൽ സഹപാഠികളെയും അധ്യാപകരെയും പഠിപ്പിക്കുന്നു.">50+ students from each BRC train at the hub in robotics, electronics, 3D printing, VR, engineering and research, then teach their own classmates and teachers.</p>
+            <p class="opp__fact"><strong class="tabular">4,418</strong> <span data-ml="വിദ്യാർത്ഥികൾ, 108 പരിപാടികൾ">students in 108 programmes</span></p>
+          </li>
+          <li class="opp">
+            <span class="tag tag--caps bg-yellow" data-ml="ഇലക്ട്രോണിക്സ്">Electronics</span>
+            <h3 data-ml="എൽ.ഇ.ഡി. ക്ലിനിക്">LED Clinic</h3>
+            <p data-ml="എൽ.ഇ.ഡി. ബൾബുകളുടെ പ്രവർത്തനം മനസ്സിലാക്കിയും കേടായവ നന്നാക്കിയും പുതിയവ നിർമ്മിച്ചും ഭൗതികശാസ്ത്രവും ഇലക്ട്രോണിക്സും പഠിക്കുന്നു. ഇ-മാലിന്യത്തെക്കുറിച്ചുള്ള അവബോധവും വളരുന്നു.">Students learn physics and electronics by understanding, repairing and making LED bulbs, and learn about e-waste along the way.</p>
+            <p class="opp__fact"><strong class="tabular">5,000+</strong> <span data-ml="ബൾബുകൾ, 600-ലധികം ക്ലിനിക്കുകളിൽ">bulbs made or remade in 600+ clinics</span></p>
+          </li>
+          <li class="opp">
+            <span class="tag tag--caps bg-teal" data-ml="പൊതുജന ശാസ്ത്രം">Citizen science</span>
+            <h3 data-ml="സിറ്റിസൺ സയൻസ്">Citizen Science</h3>
+            <p data-ml="ജലഗുണനിലവാരം, ജൈവവൈവിധ്യം, പൊതുജനാരോഗ്യം എന്നിവയിലെ യഥാർത്ഥ ഗവേഷണത്തിൽ പൊതുജനങ്ങളും പങ്കാളികളാകുന്നു. കണ്ണൂരിൽ 140-ഓളം വിദ്യാർത്ഥികൾ iNaturalist ഉപയോഗിച്ച് സസ്യജന്തുജാലങ്ങളുടെ സർവേ നടത്തി.">The public joins real research on water quality, biodiversity and public health. In Kannur, about 140 students surveyed local plants and animals with iNaturalist.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="assess-title">
+      <div class="container">
+        <div class="section-head section-head--split">
+          <div>
+            <p class="eyebrow eyebrow--blue" data-ml="വിലയിരുത്തൽ">Assessment</p>
+            <h2 id="assess-title" style="margin-top:16px" data-ml="മാർക്കല്ല, നൈപുണികളാണ് അളക്കുന്നത്.">Skills, not just scores.</h2>
+          </div>
+          <div>
+            <p data-ml="പഠനത്തിനൊപ്പം തന്നെ വിലയിരുത്തലും നടക്കുന്നു. വിദ്യാർത്ഥികൾ സ്വയവും പരസ്പരവും വിലയിരുത്തുന്നു; വ്യക്തമായ റൂബ്രിക്കുകളോടെ ഫെസിലിറ്റേറ്റർമാർ നിരീക്ഷിക്കുന്നു; സ്റ്റിക്കറുകൾ അതിനെ രസകരമാക്കുന്നു.">Assessment happens alongside learning, not after it. Students assess themselves and each other, facilitators observe with clear rubrics, and stickers make it fun.</p>
+            <p class="small muted" style="margin-top:12px" data-ml="WHO, P21, OECD, ATC21S, enGauge, UNESCO തുടങ്ങിയവയുടെ ജീവിതനൈപുണി ചട്ടക്കൂടുകളെ അടിസ്ഥാനമാക്കിയത്.">Built on life-skills frameworks from WHO, P21, OECD, ATC21S, enGauge and UNESCO.</p>
+          </div>
+        </div>
+        <p class="skills-lead"><strong class="tabular">13</strong> <span data-ml="നൈപുണികൾ, 5 മേഖലകളിൽ">skills in 5 domains</span></p>
+        <ul class="skills">
+          <li style="--c:#1673AE"><h3 data-ml="ബൗദ്ധികം">Cognitive</h3><ul><li data-ml="പ്രശ്നപരിഹാരം">Problem solving</li><li data-ml="സർഗാത്മക ചിന്ത">Creative thinking</li><li data-ml="വിമർശനാത്മക ചിന്ത">Critical thinking</li></ul></li>
+          <li style="--c:#0B7884"><h3 data-ml="ആശയവിനിമയം">Communication</h3><ul><li data-ml="ആശയവിനിമയം">Communication</li><li data-ml="അവതരണം">Presentation</li><li data-ml="സഹകരണം">Collaboration</li></ul></li>
+          <li style="--c:#C1106A"><h3 data-ml="സാമൂഹിക-വൈകാരികം">Social-emotional</h3><ul><li data-ml="സഹാനുഭൂതി">Empathy</li><li data-ml="ആത്മവിശ്വാസത്തോടെ നിലപാടെടുക്കൽ">Assertiveness</li></ul></li>
+          <li style="--c:#623494"><h3 data-ml="ഡിജിറ്റൽ സാക്ഷരത">Digital literacy</h3><ul><li data-ml="വിവര-ഡാറ്റാ സാക്ഷരത">Information and data literacy</li><li data-ml="ഡിജിറ്റൽ സാക്ഷരത">Digital literacy</li></ul></li>
+          <li style="--c:#0F7A42"><h3 data-ml="ജീവിതവും തൊഴിലും">Life and career</h3><ul><li data-ml="പൗരസാക്ഷരത">Civic literacy</li><li data-ml="മുൻകൈ">Initiative</li><li data-ml="നേതൃത്വം">Leadership</li></ul></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section section--soft" aria-labelledby="training-title">
+      <div class="container training">
+        <div>
+          <p class="eyebrow eyebrow--teal" data-ml="അധ്യാപക പരിശീലനം">Teacher training</p>
+          <h2 id="training-title" style="margin-top:16px" data-ml="അറിവ് കൈമാറുന്നവരിൽ നിന്ന് വഴികാട്ടികളിലേക്ക്.">From passing on knowledge to opening up paths.</h2>
+          <p class="lede" data-ml="അറിവ് കൈമാറുന്നവർ എന്നതിൽ നിന്ന്, വിദ്യാർത്ഥികൾക്ക് പഠനവഴികൾ തുറന്നുകൊടുക്കുന്ന ഫെസിലിറ്റേറ്റർമാരായി അധ്യാപകരെ ഉയർത്തുകയാണ് STREAM പരിശീലനങ്ങളുടെ ലക്ഷ്യം.">STREAM training helps teachers move from passing on knowledge to facilitating, opening up paths for students to learn.</p>
+          <dl class="training__stats">
+            <div><dt data-ml="പരിശീലന പരിപാടികൾ">training programmes</dt><dd class="tabular">100+</dd></div>
+            <div><dt data-ml="ഡിജിറ്റൽ റിസോഴ്സുകൾ">digital resources</dt><dd class="tabular">500+</dd></div>
+          </dl>
+        </div>
+        <ol class="cards">
+          <li class="card"><span class="num-sq bg-blue" aria-hidden="true">01</span><h3 data-ml="വിഷയങ്ങളെ ബന്ധിപ്പിക്കാൻ">Connecting subjects</h3><p data-ml="ശാസ്ത്രവും സാങ്കേതികവിദ്യയും സാമൂഹികശാസ്ത്രവും ഒരുമിപ്പിക്കുന്ന സംയോജിത മൊഡ്യൂളുകളിലൂടെ പാഠപുസ്തക ആശയങ്ങൾ ലളിതമാക്കാൻ.">Integrated modules that weave science, technology and social studies together and make textbook ideas simpler.</p></li>
+          <li class="card"><span class="num-sq bg-purple" aria-hidden="true">02</span><h3 data-ml="പുതിയ വിലയിരുത്തൽ രീതികൾ">New ways to assess</h3><p data-ml="പരീക്ഷയ്ക്കപ്പുറം പ്രായോഗിക നൈപുണികളും പ്രശ്നപരിഹാരശേഷിയും ഗവേഷണാഭിരുചിയും വിലയിരുത്താൻ.">Assessing practical skills, problem solving and research aptitude, beyond the exam.</p></li>
+          <li class="card"><span class="num-sq bg-orange" aria-hidden="true">03</span><h3 data-ml="ഹബ്ബിലെയും ഐ-ലാബിലെയും സാങ്കേതികവിദ്യ">Hub and iLab technology</h3><p data-ml="ഡിജിറ്റൽ ഫാബ്രിക്കേഷൻ, റോബോട്ടിക്സ്, വി.ആർ. എന്നിവ ഉപയോഗിക്കാനും അവയിലൂടെ വിദ്യാർത്ഥികളെക്കൊണ്ട് പ്രോജക്ടുകൾ ചെയ്യിക്കാനും.">Using digital fabrication, robotics and VR, and running student projects with them.</p></li>
+          <li class="card"><span class="num-sq bg-green" aria-hidden="true">04</span><h3 data-ml="ഗവേഷണ മെന്റർമാരാകാൻ">Mentoring research</h3><p data-ml="ലിറ്റിൽ റിസർച്ചേഴ്സ് ഗ്രൂപ്പ് ടീമുകൾക്ക് കൃത്യമായ മാർഗനിർദേശം നൽകുന്ന മെന്റർമാരാകാൻ.">Becoming mentors who give Little Researchers Group teams clear, scientific guidance.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section section--dark net-bg on-dark" aria-labelledby="how-title">
+      <div class="container">
+        <div class="section-head section-head--split">
+          <div>
+            <p class="eyebrow eyebrow--yellow" data-ml="പ്രവർത്തനങ്ങൾ">Activities</p>
+            <h2 id="how-title" style="margin-top:16px" data-ml="ഒരു STREAM പ്രവർത്തനം എങ്ങനെയിരിക്കും.">What a STREAM activity looks like.</h2>
+          </div>
+          <p data-ml="വിവിധ ക്ലാസുകളിലെ വ്യത്യസ്ത വിഷയങ്ങളിലുള്ള ആശയങ്ങൾ, നിത്യജീവിതത്തിലെ ഒരു സന്ദർഭത്തിൽ ഒരുമിച്ച് ഉപയോഗിക്കുന്നു. ചിലത് സ്കൂളിൽ നടക്കുന്നു, ചിലത് സമൂഹത്തിലേക്ക് എത്തുന്നു.">Ideas from different subjects and classes, used together on a situation from everyday life. Some happen in school; some reach out into the community.</p>
+        </div>
+        <ol class="cards cards--4">
+          <li class="card"><span class="num-sq bg-blue" aria-hidden="true">01</span><h3 data-ml="ഒരു ചോദ്യം കണ്ടെത്തുക">Find a question</h3><p data-ml="നമ്മുടെ കനാലിൽ എത്ര പ്ലാസ്റ്റിക് ഉണ്ട്?">How much plastic is in our canal?</p></li>
+          <li class="card"><span class="num-sq bg-teal" aria-hidden="true">02</span><h3 data-ml="അളക്കുക">Measure it</h3><p data-ml="ശാസ്ത്രവും ഗണിതവും: സാമ്പിളുകൾ, കണക്കുകൾ, ചാർട്ടുകൾ.">Science and maths: samples, counts and charts.</p></li>
+          <li class="card"><span class="num-sq bg-orange" aria-hidden="true">03</span><h3 data-ml="നിർമ്മിക്കുക">Build something</h3><p data-ml="എഞ്ചിനീയറിങ്ങും റോബോട്ടിക്സും: ഒരു ഒഴുകുന്ന ശേഖരണി.">Engineering and robotics: a floating collector.</p></li>
+          <li class="card"><span class="num-sq bg-pink" aria-hidden="true">04</span><h3 data-ml="പങ്കുവെക്കുക">Tell people</h3><p data-ml="കലയും സാങ്കേതികവിദ്യയും: പോസ്റ്ററുകൾ, വീഡിയോ, പഞ്ചായത്തിൽ അവതരണം.">Arts and technology: posters, a video, a talk at the panchayat.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="join-title">
+      <div class="container">
+        <div class="cta-band on-dark">
+          <div>
+            <h2 id="join-title" data-ml="നിങ്ങളുടെ സ്കൂളിൽ STREAM സെന്റർ ഉണ്ടോ?">Is there a STREAM Centre in your school?</h2>
+            <p data-ml="ആലപ്പുഴ, എറണാകുളം, പാലക്കാട്, കണ്ണൂർ, തൃശൂർ, മലപ്പുറം ജില്ലകളിലെ 87 ബി.ആർ.സി.കളിലാണ് ഇപ്പോൾ STREAM. പോർട്ടൽ ലോഗിൻ വിവരങ്ങൾക്ക് നിങ്ങളുടെ സ്കൂളിനെയോ ബി.ആർ.സി.യെയോ സമീപിക്കുക.">STREAM now runs at 87 BRCs across Alappuzha, Ernakulam, Palakkad, Kannur, Thrissur and Malappuram. Ask your school or BRC for your portal login.</p>
+          </div>
+          <a class="btn btn--primary" href="portal/login.html"><span data-ml="നിങ്ങളുടെ പോർട്ടലിൽ ലോഗിൻ ചെയ്യുക">Log in to your portal</span><i data-lucide="arrow-right" aria-hidden="true"></i></a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand" href="index.html" aria-label="STREAM Apex Hub home" data-ml-aria-label="STREAM അപെക്സ് ഹബ് ഹോം">
+            <img src="assets/logos/stream-light.png" alt="" width="131" height="44">
+          </a>
+          <p data-ml="സമഗ്രശിക്ഷ കേരളയും കൊച്ചിൻ ശാസ്ത്ര സാങ്കേതിക സർവകലാശാലയും ചേർന്ന് ഒരുക്കുന്ന STREAM Ecosystem, ഐ-ലാബ്, ക്രിയേറ്റീവ് കോർണർ എന്നിവയുടെ പോർട്ടൽ.">The portal for STREAM Ecosystem, i-LAB and Creative Corner, by Samagra Shiksha Kerala with Cochin University of Science and Technology.</p>
+          <ul class="footer-logos" aria-label="Programmes" data-ml-aria-label="പദ്ധതികൾ">
+            <li><img src="assets/logos/i-lab.png" alt="i-LAB" width="82" height="38"></li>
+            <li><img src="assets/logos/creative-corner.png" alt="Creative Corner" width="80" height="38"></li>
+            <li><img src="assets/logos/stars.png" alt="STARS project" width="65" height="38"></li>
+          </ul>
+        </div>
+        <div>
+          <h2 data-ml="കൂടുതൽ അറിയാൻ">Explore</h2>
+          <ul>
+            <li><a href="about.html" data-ml="ആമുഖം">About</a></li>
+            <li><a href="programmes.html" data-ml="പദ്ധതികൾ">Programmes</a></li>
+            <li><a href="projects.html" data-ml="പ്രോജക്ടുകൾ">Projects</a></li>
+            <li><a href="hubs.html" data-ml="ഹബ്ബുകൾ">Hubs</a></li>
+            <li><a href="newsletter.html" data-ml="വാർത്താപത്രിക">Newsletter</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2 data-ml="പോർട്ടലുകൾ">Portals</h2>
+          <ul>
+            <li><a href="portal/login.html?role=student" data-ml="വിദ്യാർത്ഥി ലോഗിൻ">Student login</a></li>
+            <li><a href="portal/login.html?role=teacher" data-ml="ടീച്ചർ ലോഗിൻ">Teacher login</a></li>
+            <li><a href="portal/login.html?role=brc" data-ml="ബി.ആർ.സി. എക്സ്പെർട്ട് ലോഗിൻ">BRC expert login</a></li>
+            <li><a href="portal/login.html?role=admin" data-ml="അഡ്മിൻ ലോഗിൻ">Admin login</a></li>
+          </ul>
+        </div>
+        <div id="contact">
+          <h2 data-ml="ബന്ധപ്പെടുക">Contact</h2>
+          <ul class="footer-contact">
+            <li><i data-lucide="map-pin" aria-hidden="true"></i><span data-ml="സമഗ്രശിക്ഷ കേരള, ആലപ്പുഴ">Samagra Shiksha Kerala, Alappuzha</span></li>
+            <li><i data-lucide="mail" aria-hidden="true"></i><a href="mailto:stream@example.org">stream@example.org</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-base">
+        <span>© <span data-year>2026</span> STREAM Apex Hub. <span data-ml="എല്ലാ അവകാശങ്ങളും നിക്ഷിപ്തം.">All rights reserved.</span></span>
+        <ul>
+          <li><a href="credits.html" data-ml="ഫോട്ടോ കടപ്പാട്">Photo credits</a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/icons.js" defer></script>
+  <script src="assets/js/site.js" defer></script>
+</body>
+</html>

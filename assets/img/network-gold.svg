@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1540 900" preserveAspectRatio="xMidYMid slice" fill="none">
+  <!-- Same network as network.svg, in STREAM yellow, for dark sections. -->
+  <g stroke="#FDB813" stroke-width="2" stroke-linejoin="round">
+    <path d="M80 168 400 75 1054 112 1353 318 1484 542 1428 842 1128 895 792 785 436 880 118 804 230 487 80 168Z"/>
+    <path d="M400 75 718 243 885 467 1054 112M718 243 1353 318M80 168 230 487 567 560 792 785M567 560 885 467 1203 617 1484 542M1203 617 1353 318M885 467 792 785M1203 617 1128 895M400 75 567 560 436 880M118 804 567 560M718 243 567 560"/>
+  </g>
+  <g fill="#FDB813">
+    <circle cx="80" cy="168" r="13"/><circle cx="400" cy="75" r="9"/><circle cx="718" cy="243" r="8"/>
+    <circle cx="1054" cy="112" r="12"/><circle cx="1353" cy="318" r="8"/><circle cx="1484" cy="542" r="12"/>
+    <circle cx="1428" cy="842" r="8"/><circle cx="1128" cy="895" r="8"/><circle cx="792" cy="785" r="12"/>
+    <circle cx="436" cy="880" r="8"/><circle cx="118" cy="804" r="8"/><circle cx="230" cy="487" r="8"/>
+    <circle cx="567" cy="560" r="11"/><circle cx="885" cy="467" r="8"/><circle cx="1203" cy="617" r="8"/>
+  </g>
+</svg>

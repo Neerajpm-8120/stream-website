@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Course — STREAM Apex Hub</title>
+  <meta name="robots" content="noindex">
+  <link rel="icon" href="../assets/logos/stream.png">
+  <link rel="stylesheet" href="../assets/css/fonts.css">
+  <link rel="stylesheet" href="../assets/css/stream.css">
+  <link rel="stylesheet" href="../assets/css/portal.css">
+</head>
+<body class="portal" data-page="course">
+  <a class="skip-link" href="#main" data-ml="പ്രധാന ഉള്ളടക്കത്തിലേക്ക്">Skip to main content</a>
+  <div class="app">
+    <aside class="sidebar" aria-label="Apex Hub" >
+      <a class="sidebar__brand" href="dashboard.html"><img src="../assets/logos/stream-light.png" alt="" width="101" height="34"><span>Apex Hub</span></a>
+      <nav aria-label="Portal" data-ml-aria-label="പോർട്ടൽ">
+        <ul class="side-nav">
+          <li><a href="dashboard.html"><i data-lucide="layout-dashboard" aria-hidden="true"></i><span data-ml="ഡാഷ്‌ബോർഡ്">Dashboard</span></a></li>
+          <li><a href="course.html" aria-current="page"><i data-lucide="book-open" aria-hidden="true"></i><span data-ml="കോഴ്സുകൾ">Courses</span></a></li>
+          <li><a href="game.html"><i data-lucide="gamepad-2" aria-hidden="true"></i><span data-ml="ഗെയിമുകൾ">Games</span></a></li>
+          <li><a href="leaderboard.html"><i data-lucide="trophy" aria-hidden="true"></i><span data-ml="ലീഡർബോർഡ്">Leaderboard</span></a></li>
+          <li><a href="olympiads.html"><i data-lucide="award" aria-hidden="true"></i><span data-ml="ഒളിമ്പ്യാഡുകൾ">Olympiads</span></a></li>
+        </ul>
+      </nav>
+      <div class="sidebar__foot">
+        <a href="../newsletter.html" data-ml="വാർത്താപത്രിക">Newsletter</a>
+        <a href="../index.html" data-ml="പൊതു വെബ്സൈറ്റ്">Public website</a>
+        <a href="login.html" data-action="logout" data-ml="ലോഗ് ഔട്ട്">Log out</a>
+      </div>
+    </aside>
+
+    <div class="app__main">
+      <header class="topbar">
+        <a class="topbar__brand" href="dashboard.html" aria-label="Apex Hub dashboard"><img src="../assets/logos/stream.png" alt="" width="95" height="32"></a>
+        <p class="topbar__title" data-ml="കോഴ്സ്">Course</p>
+        <div class="topbar__actions">
+          <div class="lang-toggle" role="group" aria-label="Language" data-ml-aria-label="ഭാഷ">
+            <button type="button" data-set-lang="en" aria-pressed="true" lang="en">EN</button>
+            <button type="button" data-set-lang="ml" aria-pressed="false" lang="ml">മല</button>
+          </div>
+          <button class="icon-btn" type="button" aria-label="Notifications, 2 new" data-ml-aria-label="അറിയിപ്പുകൾ, 2 പുതിയത്"><i data-lucide="bell" aria-hidden="true"></i><span class="dot" aria-hidden="true"></span></button>
+          <a class="avatar" href="dashboard.html" aria-label="My profile" data-ml-aria-label="എന്റെ പ്രൊഫൈൽ" data-user-initial>S</a>
+        </div>
+      </header>
+      <main id="main" class="page">
+        <div class="page__head">
+          <div>
+            <ol class="breadcrumb" style="margin-bottom:8px">
+              <li><a href="dashboard.html" data-ml="ഡാഷ്‌ബോർഡ്">Dashboard</a></li>
+              <li><a href="course.html" data-ml="കോഴ്സുകൾ">Courses</a></li>
+            </ol>
+            <h1 data-ml="സൂര്യനിൽ നിന്നുള്ള ഊർജം">Power from the sun</h1>
+            <p data-ml="8 പാഠങ്ങൾ. ഓരോ പാഠത്തിനു ശേഷവും ഒരു ചെറിയ ക്വിസ്. പുരോഗതി സ്വയം സേവ് ആകും.">8 lessons, each with a short quiz. Your progress saves by itself.</p>
+          </div>
+          <div class="progress" style="min-width:260px">
+            <div class="progress__label"><span data-course-label>3 of 8 lessons</span><span class="tabular" data-course-pct>38%</span></div>
+            <div class="progress__bar" role="progressbar" aria-label="Course progress" data-ml-aria-label="കോഴ്സ് പുരോഗതി" aria-valuemin="0" aria-valuemax="8" aria-valuenow="3" data-course-bar><div class="progress__fill" style="width:38%" data-course-fill></div></div>
+          </div>
+        </div>
+
+        <div class="course">
+          <nav class="panel" aria-label="Lessons" data-ml-aria-label="പാഠങ്ങൾ">
+            <h2 style="font-size:1.1rem" data-ml="പാഠങ്ങൾ">Lessons</h2>
+            <ol class="lessons" data-lessons></ol>
+            <p class="muted small" data-ml="ക്വിസ് പാസായാൽ അടുത്ത പാഠം തുറക്കും.">Pass a quiz to unlock the next lesson.</p>
+          </nav>
+
+          <article class="panel" style="gap:24px" aria-labelledby="lesson-title">
+            <div>
+              <p class="story__kind" data-lesson-kicker>Lesson 4</p>
+              <h2 id="lesson-title" data-lesson-title>How a solar cell makes electricity</h2>
+            </div>
+            <div class="lesson-stub" data-lesson-stub hidden><i data-lucide="file-clock" aria-hidden="true"></i><h3 data-stub-title>This lesson isn't in the demo yet</h3><p class="muted" data-stub-text></p><button class="btn btn--secondary" type="button" data-go-lesson4><span data-ml="പാഠം 4-ലേക്ക് പോകുക">Go to lesson 4</span></button></div>
+            <div data-lesson-body style="display:grid;gap:24px">
+            <div class="video">
+              <img src="../assets/img/ph-science-2.svg" alt="Video placeholder: a teacher holds a solar cell up to a lamp and the meter needle moves" data-ml-alt="താൽക്കാലിക ചിത്രം. വരേണ്ട വീഡിയോ: സോളാർ സെല്ലിനു മുന്നിൽ വിളക്ക് പിടിക്കുമ്പോൾ മീറ്റർ സൂചി ചലിക്കുന്നു">
+              <button class="video__play" type="button" aria-label="Play lesson video (4 minutes)" data-ml-aria-label="പാഠത്തിന്റെ വീഡിയോ പ്ലേ ചെയ്യുക (4 മിനിറ്റ്)"><i data-lucide="play" aria-hidden="true"></i></button>
+            </div>
+            <div class="prose">
+              <h3 data-ml="കുറിപ്പുകൾ">Notes</h3>
+              <p data-ml="സോളാർ സെൽ രണ്ട് പാളി സിലിക്കൺ കൊണ്ടാണ് നിർമ്മിച്ചിരിക്കുന്നത്. സൂര്യപ്രകാശം പതിക്കുമ്പോൾ ഇലക്ട്രോണുകൾ ഒരു പാളിയിൽ നിന്ന് മറ്റൊന്നിലേക്ക് നീങ്ങുന്നു — അതാണ് വൈദ്യുതി.">A solar cell is made of two layers of silicon. When sunlight hits it, electrons are pushed from one layer to the other. That flow of electrons is electricity.</p>
+              <ul>
+                <li data-ml="കൂടുതൽ പ്രകാശം = കൂടുതൽ വൈദ്യുതി.">More light means more current.</li>
+                <li data-ml="സെല്ലിന്റെ കോണ് പ്രധാനമാണ്: സൂര്യനു നേരെ തിരിക്കുമ്പോൾ ഏറ്റവും കൂടുതൽ.">Angle matters: a cell facing the sun straight-on makes the most.</li>
+                <li data-ml="ചൂട് കൂടുമ്പോൾ സെല്ലിന്റെ കാര്യക്ഷമത അല്പം കുറയും.">Cells work slightly worse when they get very hot.</li>
+              </ul>
+            </div>
+
+            <form class="quiz" data-quiz novalidate aria-labelledby="quiz-title">
+              <h3 id="quiz-title" data-ml="ക്വിസ്: 3 ചോദ്യങ്ങൾ, പാസാകാൻ 2 ശരിയാകണം">Quiz: 3 questions, get 2 right to pass</h3>
+              <div data-quiz-errors></div>
+              <fieldset class="question" id="q1">
+                <legend data-ml="1. സോളാർ സെല്ലിൽ ഇലക്ട്രോണുകളെ നീക്കുന്നത് എന്താണ്?">1. What pushes the electrons in a solar cell?</legend>
+                <label class="option"><input type="radio" name="q1" value="a" id="q1-first"><span data-ml="സൂര്യപ്രകാശം">Sunlight</span></label>
+                <label class="option"><input type="radio" name="q1" value="b"><span data-ml="കാറ്റ്">Wind</span></label>
+                <label class="option"><input type="radio" name="q1" value="c"><span data-ml="ബാറ്ററി">A battery</span></label>
+              </fieldset>
+              <fieldset class="question" id="q2">
+                <legend data-ml="2. ഏറ്റവും കൂടുതൽ വൈദ്യുതി കിട്ടാൻ സെൽ എങ്ങനെ വെക്കണം?">2. How should you point a cell to get the most power?</legend>
+                <label class="option"><input type="radio" name="q2" value="a" id="q2-first"><span data-ml="തറയിലേക്ക്">At the ground</span></label>
+                <label class="option"><input type="radio" name="q2" value="b"><span data-ml="സൂര്യനു നേരെ">Straight at the sun</span></label>
+                <label class="option"><input type="radio" name="q2" value="c"><span data-ml="തണലിൽ">In the shade</span></label>
+              </fieldset>
+              <fieldset class="question" id="q3">
+                <legend data-ml="3. വളരെ ചൂടുള്ള ദിവസം സെല്ലിന് എന്ത് സംഭവിക്കും?">3. What happens to a cell on a very hot day?</legend>
+                <label class="option"><input type="radio" name="q3" value="a" id="q3-first"><span data-ml="കൂടുതൽ കാര്യക്ഷമമാകും">It works much better</span></label>
+                <label class="option"><input type="radio" name="q3" value="b"><span data-ml="അല്പം കാര്യക്ഷമത കുറയും">It works slightly worse</span></label>
+                <label class="option"><input type="radio" name="q3" value="c"><span data-ml="പൂർണമായും നിൽക്കും">It stops completely</span></label>
+              </fieldset>
+              <div aria-live="polite" data-quiz-result></div>
+              <div class="btn-row">
+                <button class="btn btn--teal" type="submit" data-quiz-submit><span data-ml="ഉത്തരങ്ങൾ പരിശോധിക്കുക">Check my answers</span></button>
+                <button class="btn btn--secondary" type="button" data-next-lesson hidden><span data-ml="അടുത്ത പാഠം">Next lesson</span></button>
+              </div>
+            </form>
+            </div>
+          </article>
+        </div>
+
+      </main>
+    </div>
+  </div>
+
+  <nav class="bottom-nav" aria-label="Portal" data-ml-aria-label="പോർട്ടൽ">
+      <a href="dashboard.html"><i data-lucide="layout-dashboard" aria-hidden="true"></i><span data-ml="ഹോം">Home</span></a>
+      <a href="course.html" aria-current="page"><i data-lucide="book-open" aria-hidden="true"></i><span data-ml="കോഴ്സ്">Courses</span></a>
+      <a href="game.html"><i data-lucide="gamepad-2" aria-hidden="true"></i><span data-ml="ഗെയിം">Games</span></a>
+      <a href="leaderboard.html"><i data-lucide="trophy" aria-hidden="true"></i><span data-ml="റാങ്ക്">Ranks</span></a>
+      <a href="olympiads.html"><i data-lucide="award" aria-hidden="true"></i><span data-ml="ഒളിമ്പ്യാഡ്">Olympiads</span></a>
+  </nav>
+
+  <script src="../assets/js/icons.js" defer></script>
+  <script src="../assets/js/site.js" defer></script>
+  <script src="../assets/js/portal.js" defer></script>
+</body>
+</html>

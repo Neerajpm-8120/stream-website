@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Log in — STREAM Apex Hub</title>
+  <meta name="robots" content="noindex">
+  <link rel="icon" href="../assets/logos/stream.png">
+  <link rel="stylesheet" href="../assets/css/fonts.css">
+  <link rel="stylesheet" href="../assets/css/stream.css">
+  <link rel="stylesheet" href="../assets/css/portal.css">
+</head>
+<body data-page="login">
+  <a class="skip-link" href="#login-form" data-ml="ലോഗിൻ ഫോമിലേക്ക്">Skip to the login form</a>
+  <div class="login">
+    <section class="login__art" aria-label="About the STREAM Apex Hub portal" data-ml-aria-label="STREAM അപെക്സ് ഹബ് പോർട്ടലിനെക്കുറിച്ച്">
+      <div style="display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap">
+        <a href="../index.html" aria-label="STREAM Apex Hub home" data-ml-aria-label="STREAM അപെക്സ് ഹബ് ഹോം"><img class="logo" src="../assets/logos/stream.png" alt="" width="131" height="44"></a>
+        <div class="lang-toggle" role="group" aria-label="Language" data-ml-aria-label="ഭാഷ" style="background:rgba(255,255,255,.55)">
+          <button type="button" data-set-lang="en" aria-pressed="true" lang="en">EN</button>
+          <button type="button" data-set-lang="ml" aria-pressed="false" lang="ml">മലയാളം</button>
+        </div>
+      </div>
+      <div>
+        <h1 data-ml="പഠിക്കുക, കളിക്കുക, ശ്രദ്ധിക്കപ്പെടുക">Learn, play, get noticed</h1>
+        <p style="margin-top:16px;color:var(--ink-700)" data-ml="കോഴ്സുകൾ, ആഴ്ചതോറുമുള്ള ഗെയിമുകൾ, ലീഡർബോർഡ്, ടോക്കണുകൾ — എല്ലാം ഒരിടത്ത്.">Courses, weekly games, the leaderboard and your tokens, all in one place.</p>
+      </div>
+      <div class="mosaic" aria-hidden="true">
+        <div class="tile tile--ink tile--tl"><span class="tile__letter" style="color:var(--yellow-500)">S</span></div>
+        <div class="tile tile--wash"><img src="../assets/img/ph-game-4.svg" alt=""></div>
+        <div class="tile tile--teal tile--tr"><span class="tile__letter">T</span></div>
+        <div class="tile tile--wash tile--round"><span class="tile__letter">R</span></div>
+        <div class="tile tile--ink"><img src="../assets/img/ph-token-2.svg" alt=""></div>
+        <div class="tile tile--wash tile--br"><span class="tile__letter">E</span></div>
+      </div>
+    </section>
+
+    <main class="login__form" id="main">
+      <div class="login__card">
+        <div>
+          <h2 data-ml="STREAM അപെക്സ് ഹബ് പോർട്ടലിൽ ലോഗിൻ ചെയ്യുക">Log in to the Apex Hub portal</h2>
+          <p class="muted" style="margin-top:8px" data-ml="നിങ്ങളുടെ സ്കൂളോ ബി.ആർ.സി.യോ നൽകിയ ഉപയോക്തൃനാമം ഉപയോഗിക്കുക.">Use the username your school or BRC gave you.</p>
+        </div>
+
+        <form id="login-form" class="login__card" style="gap:20px" novalidate data-login>
+          <div data-error-summary tabindex="-1"></div>
+          <div data-role-note tabindex="-1"></div>
+
+          <fieldset class="seg-field">
+            <legend data-ml="ഞാൻ ഒരു">I am a</legend>
+            <div class="segmented">
+              <label><input type="radio" name="role" value="student" checked><span data-ml="വിദ്യാർത്ഥി">Student</span></label>
+              <label><input type="radio" name="role" value="teacher"><span data-ml="ടീച്ചർ">Teacher</span></label>
+              <label><input type="radio" name="role" value="brc"><span data-ml="ബി.ആർ.സി. എക്സ്പെർട്ട്">BRC expert</span></label>
+              <label><input type="radio" name="role" value="admin"><span data-ml="അഡ്മിൻ">Admin</span></label>
+            </div>
+          </fieldset>
+
+          <div class="field">
+            <label for="username" data-ml="ഉപയോക്തൃനാമം">Username</label>
+            <input class="input" id="username" name="username" type="text" autocomplete="username" autocapitalize="none" spellcheck="false" aria-describedby="username-hint username-error" required>
+            <span class="field__hint" id="username-hint" data-ml="ഉദാ. alp-ghss-0421">For example, alp-ghss-0421</span>
+            <span class="field__error" id="username-error"></span>
+          </div>
+
+          <div class="field">
+            <label for="password" data-ml="പാസ്‌വേഡ്">Password</label>
+            <div class="pw">
+              <input class="input" id="password" name="password" type="password" autocomplete="current-password" aria-describedby="password-error" required>
+              <button type="button" data-toggle-pw aria-label="Show password" data-ml-aria-label="പാസ്‌വേഡ് കാണിക്കുക" aria-pressed="false"><i data-lucide="eye" aria-hidden="true"></i></button>
+            </div>
+            <span class="field__error" id="password-error"></span>
+          </div>
+
+          <button class="btn btn--primary" type="submit" style="width:100%"><span data-ml="ലോഗിൻ">Log in</span></button>
+          <p style="text-align:center"><a href="#forgot" data-forgot data-ml="പാസ്‌വേഡ് മറന്നോ?">Forgot your password?</a></p>
+          <p class="notice" id="forgot" hidden data-forgot-panel><i data-lucide="key-round" aria-hidden="true"></i><span data-ml="നിങ്ങളുടെ ക്ലാസ് ടീച്ചറോടോ ബി.ആർ.സി.യോടോ ചോദിക്കുക. അവർക്ക് പാസ്‌വേഡ് പുനഃസജ്ജമാക്കാം.">Ask your class teacher or BRC. They can reset it for you.</span></p>
+        </form>
+
+        <p class="notice"><i data-lucide="info" aria-hidden="true"></i><span data-ml="ഇവിടെ സ്വയം രജിസ്റ്റർ ചെയ്യാൻ കഴിയില്ല. അക്കൗണ്ടുകൾ സ്കൂളോ ബി.ആർ.സി.യോ ആണ് ഉണ്ടാക്കുന്നത്. ഡെമോ: ഏത് ഉപയോക്തൃനാമവും പാസ്‌വേഡും പ്രവർത്തിക്കും.">You can't sign up here: your school or BRC creates accounts. Demo: any username and password will work.</span></p>
+        <p><a href="../index.html" data-ml="പൊതു വെബ്സൈറ്റിലേക്ക് മടങ്ങുക">Back to the public website</a></p>
+      </div>
+    </main>
+  </div>
+
+  <script src="../assets/js/icons.js" defer></script>
+  <script src="../assets/js/site.js" defer></script>
+  <script src="../assets/js/portal.js" defer></script>
+</body>
+</html>
