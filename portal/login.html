@@ -10,78 +10,282 @@
   <link rel="stylesheet" href="../assets/css/stream.css">
   <link rel="stylesheet" href="../assets/css/portal.css">
 </head>
-<body data-page="login">
+<body class="login-page" data-page="login">
   <a class="skip-link" href="#login-form" data-ml="ലോഗിൻ ഫോമിലേക്ക്">Skip to the login form</a>
-  <div class="login">
-    <section class="login__art" aria-label="About the STREAM Apex Hub portal" data-ml-aria-label="STREAM അപെക്സ് ഹബ് പോർട്ടലിനെക്കുറിച്ച്">
-      <div style="display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap">
-        <a href="../index.html" aria-label="STREAM Apex Hub home" data-ml-aria-label="STREAM അപെക്സ് ഹബ് ഹോം"><img class="logo" src="../assets/logos/stream.png" alt="" width="131" height="44"></a>
-        <div class="lang-toggle" role="group" aria-label="Language" data-ml-aria-label="ഭാഷ" style="background:rgba(255,255,255,.55)">
-          <button type="button" data-set-lang="en" aria-pressed="true" lang="en">EN</button>
-          <button type="button" data-set-lang="ml" aria-pressed="false" lang="ml">മലയാളം</button>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="brand" href="../index.html" aria-label="STREAM Apex Hub home" data-ml-aria-label="STREAM അപെക്സ് ഹബ് ഹോം">
+        <img src="../assets/logos/stream.png" alt="" width="119" height="40">
+      </a>
+      <nav class="nav" id="site-nav" aria-label="Main" data-ml-aria-label="പ്രധാന മെനു">
+        <ul class="nav__list">
+          <li><a class="nav__link" data-nav="about" href="../about.html" data-ml="ആമുഖം">About</a></li>
+          <li><a class="nav__link" data-nav="programmes" href="../programmes.html" data-ml="പദ്ധതികൾ">Programmes</a></li>
+          <li><a class="nav__link" data-nav="projects" href="../projects.html" data-ml="പ്രോജക്ടുകൾ">Projects</a></li>
+          <li><a class="nav__link" data-nav="hubs" href="../hubs.html" data-ml="ഹബ്ബുകൾ">Hubs</a></li>
+          <li><a class="nav__link" data-nav="newsletter" href="../newsletter.html" data-ml="വാർത്താപത്രിക">Newsletter</a></li>
+          <li><a class="nav__link" href="../index.html#contact" data-ml="ബന്ധപ്പെടുക">Contact</a></li>
+        </ul>
+        <div class="nav__portals">
+          <p data-ml="പോർട്ടലിലേക്ക് ലോഗിൻ">Log in to the portal</p>
+          <ul>
+            <li><a class="btn btn--light" href="login.html?role=student" data-role-link="student"><span data-ml="വിദ്യാർത്ഥി">Student</span></a></li>
+            <li><a class="btn btn--light" href="login.html?role=teacher" data-role-link="teacher"><span data-ml="ടീച്ചർ">Teacher</span></a></li>
+            <li><a class="btn btn--light" href="login.html?role=brc" data-role-link="brc"><span data-ml="ബി.ആർ.സി. എക്സ്പെർട്ട്">BRC expert</span></a></li>
+            <li><a class="btn btn--light" href="login.html?role=admin" data-role-link="admin"><span data-ml="അഡ്മിൻ">Admin</span></a></li>
+          </ul>
         </div>
-      </div>
-      <div>
-        <h1 data-ml="പഠിക്കുക, കളിക്കുക, ശ്രദ്ധിക്കപ്പെടുക">Learn, play, get noticed</h1>
-        <p style="margin-top:16px;color:var(--ink-700)" data-ml="കോഴ്സുകൾ, ആഴ്ചതോറുമുള്ള ഗെയിമുകൾ, ലീഡർബോർഡ്, ടോക്കണുകൾ — എല്ലാം ഒരിടത്ത്.">Courses, weekly games, the leaderboard and your tokens, all in one place.</p>
-      </div>
-      <div class="mosaic" aria-hidden="true">
-        <div class="tile tile--ink tile--tl"><span class="tile__letter" style="color:var(--yellow-500)">S</span></div>
-        <div class="tile tile--wash"><img src="../assets/img/ph-game-4.svg" alt=""></div>
-        <div class="tile tile--teal tile--tr"><span class="tile__letter">T</span></div>
-        <div class="tile tile--wash tile--round"><span class="tile__letter">R</span></div>
-        <div class="tile tile--ink"><img src="../assets/img/ph-token-2.svg" alt=""></div>
-        <div class="tile tile--wash tile--br"><span class="tile__letter">E</span></div>
-      </div>
-    </section>
-
-    <main class="login__form" id="main">
-      <div class="login__card">
-        <div>
-          <h2 data-ml="STREAM അപെക്സ് ഹബ് പോർട്ടലിൽ ലോഗിൻ ചെയ്യുക">Log in to the Apex Hub portal</h2>
-          <p class="muted" style="margin-top:8px" data-ml="നിങ്ങളുടെ സ്കൂളോ ബി.ആർ.സി.യോ നൽകിയ ഉപയോക്തൃനാമം ഉപയോഗിക്കുക.">Use the username your school or BRC gave you.</p>
+      </nav>
+      <div class="header-actions">
+        <div class="lang-toggle" role="group" aria-label="Language" data-ml-aria-label="ഭാഷ">
+          <i data-lucide="globe" class="lang-toggle__globe" aria-hidden="true"></i>
+          <button type="button" data-set-lang="ml" aria-pressed="false" lang="ml" aria-label="മലയാളം">മല</button>
+          <button type="button" data-set-lang="en" aria-pressed="true" lang="en" aria-label="English">EN</button>
         </div>
+        <div class="login-menu">
+          <button class="btn btn--dark login-menu__btn" type="button" aria-expanded="false" aria-controls="login-list"><span data-ml="ലോഗിൻ">Login</span><i data-lucide="chevron-down" aria-hidden="true"></i></button>
+          <ul class="login-menu__list" id="login-list" hidden>
+            <li><a href="login.html?role=student" data-role-link="student"><span class="icon-sq bg-yellow" aria-hidden="true"><i data-lucide="graduation-cap"></i></span><span data-ml="വിദ്യാർത്ഥി ലോഗിൻ">Student login</span></a></li>
+            <li><a href="login.html?role=teacher" data-role-link="teacher"><span class="icon-sq bg-teal" aria-hidden="true"><i data-lucide="presentation"></i></span><span data-ml="ടീച്ചർ ലോഗിൻ">Teacher login</span></a></li>
+            <li><a href="login.html?role=brc" data-role-link="brc"><span class="icon-sq bg-orange" aria-hidden="true"><i data-lucide="house"></i></span><span data-ml="ബി.ആർ.സി. എക്സ്പെർട്ട് ലോഗിൻ">BRC expert login</span></a></li>
+            <li><a href="login.html?role=admin" data-role-link="admin"><span class="icon-sq bg-purple" aria-hidden="true"><i data-lucide="shield-check"></i></span><span data-ml="അഡ്മിൻ ലോഗിൻ">Admin login</span></a></li>
+          </ul>
+        </div>
+        <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Menu" data-ml-aria-label="മെനു"><i data-lucide="menu" aria-hidden="true"></i></button>
+      </div>
+    </div>
+  </header>
 
-        <form id="login-form" class="login__card" style="gap:20px" novalidate data-login>
-          <div data-error-summary tabindex="-1"></div>
-          <div data-role-note tabindex="-1"></div>
+  <main class="login-shell" id="main">
+    <div class="login-bg-art" aria-hidden="true" data-parallax-bg>
+      <svg class="login-bg-svg" viewBox="0 0 1200 720" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <g class="bg-float bg-float--slow">
+          <circle cx="130" cy="140" r="24" stroke="#FDB813" stroke-width="1.5" stroke-dasharray="4 6"/>
+          <circle cx="130" cy="140" r="4" fill="#FDB813"/>
+          <path d="M130 140 L250 210 L195 320" stroke="#D1D5DB" stroke-width="1.2" stroke-dasharray="3 5"/>
+          <circle cx="250" cy="210" r="3" fill="#9CA3AF"/>
+          <circle cx="195" cy="320" r="3.5" fill="#FDB813"/>
+        </g>
+        <g class="bg-float bg-float--med">
+          <circle cx="1060" cy="160" r="34" stroke="#E5E7EB" stroke-width="1.5"/>
+          <circle cx="1060" cy="160" r="14" stroke="#FDB813" stroke-width="1.5"/>
+          <path d="M1000 260 L1060 160 L1130 230" stroke="#E5E7EB" stroke-width="1.2"/>
+          <circle cx="1000" cy="260" r="3" fill="#9CA3AF"/>
+          <circle cx="1130" cy="230" r="3.5" fill="#FDB813"/>
+        </g>
+        <g class="bg-float bg-float--fast">
+          <path d="M170 540 L175 552 L187 557 L175 562 L170 574 L165 562 L153 557 L165 552 Z" stroke="#FDB813" stroke-width="1.5" fill="#FFF8E6"/>
+          <circle cx="990" cy="540" r="18" stroke="#FDB813" stroke-width="1.4" stroke-dasharray="3 4"/>
+          <path d="M1070 500 L1074 509 L1083 513 L1074 517 L1070 526 L1066 517 L1057 513 L1066 509 Z" stroke="#9CA3AF" stroke-width="1.3"/>
+          <circle cx="300" cy="610" r="3" fill="#D1D5DB"/>
+          <circle cx="880" cy="100" r="2.5" fill="#FDB813"/>
+        </g>
+      </svg>
+    </div>
 
-          <fieldset class="seg-field">
-            <legend data-ml="ഞാൻ ഒരു">I am a</legend>
-            <div class="segmented">
-              <label><input type="radio" name="role" value="student" checked><span data-ml="വിദ്യാർത്ഥി">Student</span></label>
-              <label><input type="radio" name="role" value="teacher"><span data-ml="ടീച്ചർ">Teacher</span></label>
-              <label><input type="radio" name="role" value="brc"><span data-ml="ബി.ആർ.സി. എക്സ്പെർട്ട്">BRC expert</span></label>
-              <label><input type="radio" name="role" value="admin"><span data-ml="അഡ്മിൻ">Admin</span></label>
+    <div class="container login-shell__inner">
+      <div class="login-frame" data-login-card>
+        <!-- Left interactive companion stage -->
+        <aside class="login-stage" aria-label="STREAM portal companion" data-ml-aria-label="STREAM പോർട്ടൽ സഹായി">
+          <div class="stage-badge">
+            <span class="stage-badge__dot" aria-hidden="true"></span>
+            <span data-stage-tag data-ml="വിദ്യാർത്ഥി മോഡ്">Student mode</span>
+          </div>
+
+          <div class="mascot-wrap" data-mascot="idle" data-role-theme="student">
+            <div class="mascot-speech" aria-live="polite">
+              <span data-mascot-speech data-ml="പര്യവേക്ഷണം ചെയ്യാനും നിർമ്മിക്കാനും തയ്യാറാണോ?">Ready to explore &amp; build?</span>
+            </div>
+
+            <svg class="mascot-svg" viewBox="0 0 180 170" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <!-- Soft shadow -->
+              <ellipse class="mascot__shadow" cx="90" cy="154" rx="44" ry="7" fill="#E5E7EB"/>
+
+              <!-- Celebratory sparkles (visible on success/hover) -->
+              <g class="mascot__sparks">
+                <path d="M26 52 L29 59 L36 62 L29 65 L26 72 L23 65 L16 62 L23 59 Z" fill="#FDB813"/>
+                <path d="M152 44 L154 49 L159 51 L154 53 L152 58 L150 53 L145 51 L150 49 Z" fill="#FDB813"/>
+                <circle cx="146" cy="94" r="3.5" fill="#FDB813"/>
+                <circle cx="34" cy="100" r="3" fill="#1f2937"/>
+              </g>
+
+              <!-- Antenna -->
+              <g class="mascot__antenna">
+                <line x1="90" y1="36" x2="90" y2="20" stroke="#1f2937" stroke-width="3" stroke-linecap="round"/>
+                <circle cx="90" cy="16" r="6" fill="#FDB813" stroke="#1f2937" stroke-width="2.5"/>
+              </g>
+
+              <!-- Role-specific top accessory -->
+              <g class="mascot__acc mascot__acc--student">
+                <rect x="46" y="42" width="88" height="14" rx="7" fill="#FDB813" stroke="#1f2937" stroke-width="2.4"/>
+                <circle cx="70" cy="49" r="5" fill="#FFFFFF" stroke="#1f2937" stroke-width="2"/>
+                <circle cx="110" cy="49" r="5" fill="#FFFFFF" stroke="#1f2937" stroke-width="2"/>
+              </g>
+              <g class="mascot__acc mascot__acc--teacher">
+                <path d="M58 44 L90 32 L122 44 L90 54 Z" fill="#1f2937"/>
+                <circle cx="122" cy="46" r="3" fill="#FDB813"/>
+              </g>
+              <g class="mascot__acc mascot__acc--brc">
+                <circle cx="90" cy="42" r="10" fill="#FFF8E6" stroke="#1f2937" stroke-width="2.4"/>
+                <polygon points="94,38 91.5,43.5 86,46 88.5,40.5" fill="#FDB813" stroke="#1f2937" stroke-width="1.4"/>
+              </g>
+              <g class="mascot__acc mascot__acc--admin">
+                <path d="M90 30 L104 35 V44 C104 51 98 56 90 59 C82 56 76 51 76 44 V35 Z" fill="#FDB813" stroke="#1f2937" stroke-width="2.2"/>
+                <circle cx="90" cy="44" r="2.5" fill="#1f2937"/>
+              </g>
+
+              <!-- Body / Head -->
+              <g class="mascot__body">
+                <rect x="42" y="50" width="96" height="84" rx="28" fill="#FFFFFF" stroke="#1f2937" stroke-width="3"/>
+                <!-- Ears -->
+                <rect x="32" y="80" width="10" height="24" rx="5" fill="#FDB813" stroke="#1f2937" stroke-width="2.5"/>
+                <rect x="138" y="80" width="10" height="24" rx="5" fill="#FDB813" stroke="#1f2937" stroke-width="2.5"/>
+
+                <!-- Face visor -->
+                <rect x="54" y="66" width="72" height="44" rx="16" fill="#FFF8E6" stroke="#E5E7EB" stroke-width="2"/>
+
+                <!-- Eyes -->
+                <g class="mascot__eyes">
+                  <g class="mascot__eye mascot__eye--left">
+                    <circle cx="74" cy="86" r="8.5" fill="#FFFFFF" stroke="#1f2937" stroke-width="2.2"/>
+                    <circle class="mascot__pupil" cx="74" cy="86" r="4" fill="#1f2937"/>
+                    <circle cx="75.8" cy="84.2" r="1.4" fill="#FFFFFF"/>
+                  </g>
+                  <g class="mascot__eye mascot__eye--right">
+                    <circle cx="106" cy="86" r="8.5" fill="#FFFFFF" stroke="#1f2937" stroke-width="2.2"/>
+                    <circle class="mascot__pupil" cx="106" cy="86" r="4" fill="#1f2937"/>
+                    <circle cx="107.8" cy="84.2" r="1.4" fill="#FFFFFF"/>
+                  </g>
+                </g>
+
+                <!-- Mouth -->
+                <path class="mascot__mouth mascot__mouth--smile" d="M81 101 Q90 108 99 101" stroke="#1f2937" stroke-width="2.5" stroke-linecap="round" fill="none"/>
+                <circle class="mascot__mouth mascot__mouth--o" cx="90" cy="103" r="4" fill="#1f2937"/>
+
+                <!-- Cheeks -->
+                <circle cx="63" cy="97" r="4" fill="#FDB813" opacity="0.45"/>
+                <circle cx="117" cy="97" r="4" fill="#FDB813" opacity="0.45"/>
+              </g>
+
+              <!-- Paws / Hands (raise to cover eyes on password focus!) -->
+              <g class="mascot__hands">
+                <rect class="mascot__hand mascot__hand--left" x="48" y="124" width="24" height="18" rx="9" fill="#FDB813" stroke="#1f2937" stroke-width="2.5"/>
+                <rect class="mascot__hand mascot__hand--right" x="108" y="124" width="24" height="18" rx="9" fill="#FDB813" stroke="#1f2937" stroke-width="2.5"/>
+              </g>
+            </svg>
+          </div>
+
+          <!-- Interactive 3-step progress trail -->
+          <ol class="spark-trail" aria-label="Sign in steps" data-ml-aria-label="ലോഗിൻ ഘട്ടങ്ങൾ">
+            <li class="spark-trail__step is-done" data-step="role">
+              <span class="spark-trail__dot">1</span>
+              <span data-ml="റോൾ">Role</span>
+            </li>
+            <li class="spark-trail__line" aria-hidden="true"></li>
+            <li class="spark-trail__step" data-step="id">
+              <span class="spark-trail__dot">2</span>
+              <span data-ml="ഐ.ഡി.">ID</span>
+            </li>
+            <li class="spark-trail__line" aria-hidden="true"></li>
+            <li class="spark-trail__step" data-step="pw">
+              <span class="spark-trail__dot">3</span>
+              <span data-ml="പാസ്‌വേഡ്">Password</span>
+            </li>
+          </ol>
+        </aside>
+
+        <!-- Right clean form pane -->
+        <div class="login-form-pane">
+          <div class="login-card__head">
+            <p class="login-card__eyebrow" data-ml="പോർട്ടലിലേക്ക് ലോഗിൻ">LOG IN TO THE PORTAL</p>
+            <div class="login-card__title-row">
+              <div class="login-role-illu" data-role-illu aria-hidden="true"></div>
+              <div class="login-card__title-copy">
+                <p class="login-card__greeting" data-role-greeting data-ml="പര്യവേക്ഷണം ചെയ്യാനും നിർമ്മിക്കാനും തയ്യാറാണോ?">Ready to explore &amp; build?</p>
+                <h1 class="login-card__title" data-role-title data-ml="വിദ്യാർത്ഥി ലോഗിൻ">Student login</h1>
+                <p class="login-card__sub" data-role-sub data-ml="നിങ്ങളുടെ സ്കൂളോ ബി.ആർ.സി.യോ നൽകിയ ഉപയോക്തൃനാമം ഉപയോഗിക്കുക.">Use the identifier your school or BRC gave you.</p>
+              </div>
+            </div>
+          </div>
+
+          <fieldset class="role-switch">
+            <legend class="role-switch__legend" data-ml="ഞാൻ ഒരു">I am a</legend>
+            <div class="role-switch__grid">
+              <label class="role-switch__opt">
+                <input type="radio" name="role" value="student" checked>
+                <i data-lucide="graduation-cap" aria-hidden="true"></i>
+                <span data-ml="വിദ്യാർത്ഥി">Student</span>
+              </label>
+              <label class="role-switch__opt">
+                <input type="radio" name="role" value="teacher">
+                <i data-lucide="presentation" aria-hidden="true"></i>
+                <span data-ml="ടീച്ചർ">Teacher</span>
+              </label>
+              <label class="role-switch__opt">
+                <input type="radio" name="role" value="brc">
+                <i data-lucide="house" aria-hidden="true"></i>
+                <span data-ml="ബി.ആർ.സി. എക്സ്പെർട്ട്">BRC expert</span>
+              </label>
+              <label class="role-switch__opt">
+                <input type="radio" name="role" value="admin">
+                <i data-lucide="shield-check" aria-hidden="true"></i>
+                <span data-ml="അഡ്മിൻ">Admin</span>
+              </label>
             </div>
           </fieldset>
 
-          <div class="field">
-            <label for="username" data-ml="ഉപയോക്തൃനാമം">Username</label>
-            <input class="input" id="username" name="username" type="text" autocomplete="username" autocapitalize="none" spellcheck="false" aria-describedby="username-hint username-error" required>
-            <span class="field__hint" id="username-hint" data-ml="ഉദാ. alp-ghss-0421">For example, alp-ghss-0421</span>
-            <span class="field__error" id="username-error"></span>
-          </div>
+          <form id="login-form" class="login-form" novalidate data-login>
+            <div data-error-summary tabindex="-1"></div>
+            <div data-auth-banner tabindex="-1"></div>
 
-          <div class="field">
-            <label for="password" data-ml="പാസ്‌വേഡ്">Password</label>
-            <div class="pw">
-              <input class="input" id="password" name="password" type="password" autocomplete="current-password" aria-describedby="password-error" required>
-              <button type="button" data-toggle-pw aria-label="Show password" data-ml-aria-label="പാസ്‌വേഡ് കാണിക്കുക" aria-pressed="false"><i data-lucide="eye" aria-hidden="true"></i></button>
+            <div class="field">
+              <label for="username" data-ml="ഇമെയിൽ അല്ലെങ്കിൽ ഉപയോക്തൃനാമം">Email or username</label>
+              <input class="input" id="username" name="username" type="text" autocomplete="username" autocapitalize="none" spellcheck="false" aria-describedby="username-hint username-error" required>
+              <span class="field__hint" id="username-hint" data-role-hint data-ml="ഉദാ. alp-ghss-0421">For example, alp-ghss-0421</span>
+              <span class="field__error" id="username-error"></span>
             </div>
-            <span class="field__error" id="password-error"></span>
-          </div>
 
-          <button class="btn btn--primary" type="submit" style="width:100%"><span data-ml="ലോഗിൻ">Log in</span></button>
-          <p style="text-align:center"><a href="#forgot" data-forgot data-ml="പാസ്‌വേഡ് മറന്നോ?">Forgot your password?</a></p>
-          <p class="notice" id="forgot" hidden data-forgot-panel><i data-lucide="key-round" aria-hidden="true"></i><span data-ml="നിങ്ങളുടെ ക്ലാസ് ടീച്ചറോടോ ബി.ആർ.സി.യോടോ ചോദിക്കുക. അവർക്ക് പാസ്‌വേഡ് പുനഃസജ്ജമാക്കാം.">Ask your class teacher or BRC. They can reset it for you.</span></p>
-        </form>
+            <div class="field">
+              <label for="password" data-ml="പാസ്‌വേഡ്">Password</label>
+              <div class="pw">
+                <input class="input" id="password" name="password" type="password" autocomplete="current-password" aria-describedby="password-error" required>
+                <button type="button" class="pw-peek" data-toggle-pw aria-label="Show password" data-ml-aria-label="പാസ്‌വേഡ് കാണിക്കുക" aria-pressed="false">
+                  <svg class="pw-peek__svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path class="pw-peek__lid" d="M2 12s3.5-6 10-6 10 6 10 6-3.5 6-10 6-10-6-10-6Z"/>
+                    <circle class="pw-peek__pupil" cx="12" cy="12" r="2.7"/>
+                    <line class="pw-peek__slash" x1="4" y1="20" x2="20" y2="4"/>
+                  </svg>
+                </button>
+              </div>
+              <span class="field__error" id="password-error"></span>
+            </div>
 
-        <p class="notice"><i data-lucide="info" aria-hidden="true"></i><span data-ml="ഇവിടെ സ്വയം രജിസ്റ്റർ ചെയ്യാൻ കഴിയില്ല. അക്കൗണ്ടുകൾ സ്കൂളോ ബി.ആർ.സി.യോ ആണ് ഉണ്ടാക്കുന്നത്. ഡെമോ: ഏത് ഉപയോക്തൃനാമവും പാസ്‌വേഡും പ്രവർത്തിക്കും.">You can't sign up here: your school or BRC creates accounts. Demo: any username and password will work.</span></p>
-        <p><a href="../index.html" data-ml="പൊതു വെബ്സൈറ്റിലേക്ക് മടങ്ങുക">Back to the public website</a></p>
+            <button class="btn btn--primary login-submit" type="submit" data-submit-btn>
+              <span class="login-spinner" aria-hidden="true"></span>
+              <span data-submit-label data-ml="ലോഗിൻ ചെയ്യുക">Sign in</span>
+              <i data-lucide="arrow-right" class="login-submit__arrow" aria-hidden="true"></i>
+            </button>
+
+            <div class="login-links">
+              <a href="#forgot" data-forgot data-ml="പാസ്‌വേഡ് മറന്നോ?">Forgot your password?</a>
+              <a href="../index.html" data-ml="പൊതു വെബ്സൈറ്റിലേക്ക് മടങ്ങുക">Back to website</a>
+            </div>
+
+            <p class="notice" id="forgot" hidden data-forgot-panel>
+              <i data-lucide="key-round" aria-hidden="true"></i>
+              <span data-ml="നിങ്ങളുടെ ക്ലാസ് ടീച്ചറോടോ ബി.ആർ.സി.യോടോ അഡ്മിനോടോ ചോദിക്കുക. അവർക്ക് പാസ്‌വേഡ് പുനഃസജ്ജമാക്കാം.">Ask your class teacher, BRC coordinator, or programme admin. They can reset it for you.</span>
+            </p>
+          </form>
+
+          <p class="login-card__foot">
+            <i data-lucide="info" aria-hidden="true"></i>
+            <span data-ml="സ്വയം രജിസ്റ്റർ ചെയ്യാൻ കഴിയില്ല. അക്കൗണ്ടുകൾ സ്കൂളോ ബി.ആർ.സി.യോ പ്രോഗ്രാം അഡ്മിനോ ആണ് നൽകുന്നത്.">Accounts are issued by your school, BRC, or programme admin. Self-registration is disabled.</span>
+          </p>
+        </div>
       </div>
-    </main>
-  </div>
+    </div>
+  </main>
 
   <script src="../assets/js/icons.js" defer></script>
   <script src="../assets/js/site.js" defer></script>

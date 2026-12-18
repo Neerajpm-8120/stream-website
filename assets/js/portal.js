@@ -52,19 +52,239 @@
   }
 
   /* ================= LOGIN ================= */
+  var ROLE_META = {
+    student: {
+      dest: "dashboard.html",
+      stageTag: ["Student mode", "വിദ്യാർത്ഥി മോഡ്"],
+      greeting: ["Ready to explore & build?", "പര്യവേക്ഷണം ചെയ്യാനും നിർമ്മിക്കാനും തയ്യാറാണോ?"],
+      title: ["Student login", "വിദ്യാർത്ഥി ലോഗിൻ"],
+      sub: ["Use the identifier your school or BRC gave you.", "നിങ്ങളുടെ സ്കൂളോ ബി.ആർ.സി.യോ നൽകിയ ഉപയോക്തൃനാമം ഉപയോഗിക്കുക."],
+      hint: ["For example, alp-ghss-0421", "ഉദാ. alp-ghss-0421"],
+      svg: '<svg viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M16.5 4.5c3.5-.5 6.5 2.5 6 6-.5 3.6-4.2 7.2-8.2 9.4l-5.2-5.2c2.2-4 5.8-7.7 9.4-8.2Z" stroke="#1f2937" stroke-width="1.8" stroke-linejoin="round" fill="#FFF8E6"/><circle cx="16.5" cy="10.5" r="2" fill="#FDB813" stroke="#1f2937" stroke-width="1.4"/><path d="M9.1 14.7 5.5 15l3.1 3.1M13.3 18.9l-.3 3.6-3.1-3.1" stroke="#1f2937" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M5.5 22.5 8 20" stroke="#FDB813" stroke-width="2" stroke-linecap="round"/></svg>'
+    },
+    teacher: {
+      dest: "teacher-dashboard.html",
+      stageTag: ["Teacher mode", "ടീച്ചർ മോഡ്"],
+      greeting: ["Inspire today's makers.", "ഇന്നത്തെ പ്രതിഭകൾക്ക് വഴികാട്ടാം."],
+      title: ["Teacher login", "ടീച്ചർ ലോഗിൻ"],
+      sub: ["Sign in with your school teacher email or ID.", "നിങ്ങളുടെ സ്കൂൾ ടീച്ചർ ഇമെയിൽ അല്ലെങ്കിൽ ഐ.ഡി. ഉപയോഗിച്ച് ലോഗിൻ ചെയ്യുക."],
+      hint: ["For example, teacher@ghss.edu.in", "ഉദാ. teacher@ghss.edu.in"],
+      svg: '<svg viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M14 5a6.5 6.5 0 0 0-4 11.6c.7.6 1 1.3 1 2.1v.8h6v-.8c0-.8.3-1.5 1-2.1A6.5 6.5 0 0 0 14 5Z" fill="#FFF8E6" stroke="#1f2937" stroke-width="1.8" stroke-linejoin="round"/><path d="M11.5 22h5M12.5 24.5h3" stroke="#1f2937" stroke-width="1.8" stroke-linecap="round"/><path d="M14 2v1.5M5.5 5.5l1.1 1.1M22.5 5.5l-1.1 1.1" stroke="#FDB813" stroke-width="1.8" stroke-linecap="round"/></svg>'
+    },
+    brc: {
+      dest: "expert-dashboard.html",
+      stageTag: ["BRC expert mode", "ബി.ആർ.സി. എക്സ്പെർട്ട് മോഡ്"],
+      greeting: ["Guide your block's hubs.", "നിങ്ങളുടെ ബ്ലോക്കിലെ ഹബ്ബുകളെ നയിക്കൂ."],
+      title: ["BRC expert login", "ബി.ആർ.സി. എക്സ്പെർട്ട് ലോഗിൻ"],
+      sub: ["Sign in with your Block Resource Centre credentials.", "നിങ്ങളുടെ ബി.ആർ.സി. അക്കൗണ്ട് വിവരങ്ങൾ ഉപയോഗിച്ച് ലോഗിൻ ചെയ്യുക."],
+      hint: ["For example, brc-alp@stream.kerala.gov.in", "ഉദാ. brc-alp@stream.kerala.gov.in"],
+      svg: '<svg viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg"><circle cx="14" cy="14" r="9.5" fill="#FFF8E6" stroke="#1f2937" stroke-width="1.8"/><polygon points="17.8,10.2 15.6,15.6 10.2,17.8 12.4,12.4" fill="#FDB813" stroke="#1f2937" stroke-width="1.5" stroke-linejoin="round"/><circle cx="14" cy="14" r="1.2" fill="#1f2937"/></svg>'
+    },
+    admin: {
+      dest: "admin-dashboard.html",
+      stageTag: ["Admin mode", "അഡ്മിൻ മോഡ്"],
+      greeting: ["Ecosystem control centre.", "STREAM ഇക്കോസിസ്റ്റം കൺട്രോൾ സെന്റർ."],
+      title: ["Admin login", "അഡ്മിൻ ലോഗിൻ"],
+      sub: ["Programme administrator access for STREAM Apex Hub.", "STREAM അപെക്സ് ഹബ് പ്രോഗ്രാം അഡ്മിൻ ലോഗിൻ."],
+      hint: ["For example, admin@stream.kerala.gov.in", "ഉദാ. admin@stream.kerala.gov.in"],
+      svg: '<svg viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M14 4.2 21.5 7v6.3c0 4.9-3.2 8.7-7.5 10.5-4.3-1.8-7.5-5.6-7.5-10.5V7L14 4.2Z" fill="#FFF8E6" stroke="#1f2937" stroke-width="1.8" stroke-linejoin="round"/><circle cx="14" cy="12.2" r="2.1" fill="#FDB813" stroke="#1f2937" stroke-width="1.4"/><path d="M14 14.3v3.2" stroke="#1f2937" stroke-width="1.8" stroke-linecap="round"/></svg>'
+    }
+  };
+
+  function normalizeRole(raw) {
+    var clean = String(raw || "").toLowerCase().replace(/[^a-z]/g, "");
+    if (clean === "expert") return "brc";
+    return ROLE_META[clean] ? clean : "student";
+  }
+
   function initLogin() {
     var form = $("[data-login]"); if (!form) return;
-    // Links from the public site say which role is logging in: login.html?role=teacher
-    var wanted = (new URLSearchParams(window.location.search).get("role") || "").toLowerCase();
-    var wantedInput = wanted && form.querySelector('[name=role][value="' + wanted.replace(/[^a-z]/g, "") + '"]');
-    if (wantedInput) wantedInput.checked = true;
+    var card = $("[data-login-card]");
+    var roleInputs = $$('[name="role"]');
+    var illuEl = $("[data-role-illu]");
+    var greetingEl = $("[data-role-greeting]");
+    var titleEl = $("[data-role-title]");
+    var subEl = $("[data-role-sub]");
+    var hintEl = $("[data-role-hint]");
+    var stageTagEl = $("[data-stage-tag]");
+    var mascotWrap = $("[data-mascot]");
+    var mascotSpeech = $("[data-mascot-speech]");
+    var pupils = $$(".mascot__pupil");
+    var stepId = $('[data-step="id"]');
+    var stepPw = $('[data-step="pw"]');
+    var authBanner = $("[data-auth-banner]");
+    var sum = $("[data-error-summary]");
+    var submitBtn = $("[data-submit-btn]");
+    var submitLabel = $("[data-submit-label]");
+    var userInput = $("#username");
     var pwBtn = $("[data-toggle-pw]"), pw = $("#password");
+
+    function currentRole() {
+      var checked = roleInputs.find(function (r) { return r.checked; });
+      return normalizeRole(checked ? checked.value : "student");
+    }
+
+    function replayAnim(el, cls) {
+      if (!el || reduceMotion) return;
+      el.classList.remove(cls);
+      void el.offsetWidth;
+      el.classList.add(cls);
+    }
+
+    function setPupils(x, y) {
+      if (reduceMotion) return;
+      pupils.forEach(function (p) {
+        p.style.transform = "translate(" + x + "px, " + y + "px)";
+      });
+    }
+
+    function setMascot(state, speechEn, speechMl) {
+      if (mascotWrap) mascotWrap.setAttribute("data-mascot", state);
+      if (mascotSpeech && speechEn) {
+        mascotSpeech.setAttribute("data-ml", speechMl || speechEn);
+        mascotSpeech.textContent = t(speechEn, speechMl);
+      }
+      if (state === "idle") setPupils(0, 0);
+    }
+
+    function syncTrail() {
+      if (stepId) stepId.classList.toggle("is-done", Boolean(userInput.value.trim()));
+      if (stepPw) stepPw.classList.toggle("is-done", Boolean(pw.value.length));
+    }
+
+    function shakeCard() {
+      replayAnim(card, "is-shaking");
+    }
+
+    function applyRoleUI(role, animate) {
+      var meta = ROLE_META[role] || ROLE_META.student;
+      if (mascotWrap) mascotWrap.setAttribute("data-role-theme", role);
+      if (stageTagEl) {
+        stageTagEl.setAttribute("data-ml", meta.stageTag[1]);
+        stageTagEl.textContent = t(meta.stageTag[0], meta.stageTag[1]);
+      }
+      setMascot("idle", meta.greeting[0], meta.greeting[1]);
+      if (illuEl) {
+        illuEl.innerHTML = meta.svg;
+        if (animate) replayAnim(illuEl, "is-pop");
+      }
+      if (greetingEl) {
+        greetingEl.setAttribute("data-ml", meta.greeting[1]);
+        greetingEl.textContent = t(meta.greeting[0], meta.greeting[1]);
+        if (animate) replayAnim(greetingEl, "is-animating");
+      }
+      if (titleEl) {
+        titleEl.setAttribute("data-ml", meta.title[1]);
+        titleEl.textContent = t(meta.title[0], meta.title[1]);
+      }
+      if (subEl) {
+        subEl.setAttribute("data-ml", meta.sub[1]);
+        subEl.textContent = t(meta.sub[0], meta.sub[1]);
+      }
+      if (hintEl) {
+        hintEl.setAttribute("data-ml", meta.hint[1]);
+        hintEl.textContent = t(meta.hint[0], meta.hint[1]);
+      }
+      document.title = t(meta.title[0], meta.title[1]) + " — STREAM Apex Hub";
+      icons();
+    }
+
+    function clearBanners() {
+      if (authBanner) { authBanner.className = ""; authBanner.innerHTML = ""; }
+      if (sum) { sum.className = ""; sum.innerHTML = ""; }
+    }
+
+    var wanted = new URLSearchParams(window.location.search).get("role");
+    var initialRole = normalizeRole(wanted);
+    var wantedInput = roleInputs.find(function (r) { return r.value === initialRole; });
+    if (wantedInput) wantedInput.checked = true;
+    applyRoleUI(currentRole(), false);
+    syncTrail();
+
+    roleInputs.forEach(function (input) {
+      input.addEventListener("change", function () {
+        clearBanners();
+        applyRoleUI(currentRole(), true);
+      });
+    });
+
+    $$("[data-role-link]").forEach(function (a) {
+      a.addEventListener("click", function (e) {
+        var r = normalizeRole(a.getAttribute("data-role-link"));
+        var target = roleInputs.find(function (i) { return i.value === r; });
+        if (target) {
+          e.preventDefault();
+          target.checked = true;
+          clearBanners();
+          applyRoleUI(r, true);
+          if (window.history && window.history.replaceState) {
+            window.history.replaceState(null, "", "login.html?role=" + r);
+          }
+          var menuBtn = $(".login-menu__btn");
+          if (menuBtn && menuBtn.getAttribute("aria-expanded") === "true") menuBtn.click();
+        }
+      });
+    });
+
+    document.addEventListener("stream:lang", function () {
+      applyRoleUI(currentRole(), false);
+      setLoading(submitBtn.disabled);
+    });
+
+    var parallaxBg = $("[data-parallax-bg]");
+    if (parallaxBg && !reduceMotion && window.matchMedia && window.matchMedia("(pointer: fine)").matches) {
+      document.addEventListener("mousemove", function (e) {
+        var x = (e.clientX / window.innerWidth - 0.5) * 14;
+        var y = (e.clientY / window.innerHeight - 0.5) * 10;
+        parallaxBg.style.transform = "translate3d(" + x.toFixed(1) + "px, " + y.toFixed(1) + "px, 0)";
+      });
+    }
+
+    userInput.addEventListener("focus", function () {
+      setMascot("typing", "Typing your ID…", "നിങ്ങളുടെ ഐ.ഡി. ടൈപ്പ് ചെയ്യുന്നു…");
+      var len = Math.min(userInput.value.length, 24);
+      setPupils(((len / 24) * 4 - 2).toFixed(1), 1.5);
+    });
+    userInput.addEventListener("input", function () {
+      syncTrail();
+      var len = Math.min(userInput.value.length, 24);
+      setPupils(((len / 24) * 4 - 2).toFixed(1), 1.5);
+    });
+    userInput.addEventListener("blur", function () {
+      var meta = ROLE_META[currentRole()];
+      setMascot("idle", meta.greeting[0], meta.greeting[1]);
+    });
+
+    function syncPwMascot() {
+      if (document.activeElement === pw || pw.type === "text") {
+        if (pw.type === "text") {
+          setMascot("peek", "One quick peek!", "ഒരു ചെറിയ നോട്ടം!");
+        } else {
+          setMascot("cover", "No peeking! Your secret is safe.", "ഞാൻ നോക്കുന്നില്ല! പാസ്‌വേഡ് സുരക്ഷിതമാണ്.");
+        }
+      } else {
+        var meta = ROLE_META[currentRole()];
+        setMascot("idle", meta.greeting[0], meta.greeting[1]);
+      }
+    }
+    pw.addEventListener("focus", syncPwMascot);
+    pw.addEventListener("input", syncTrail);
+    pw.addEventListener("blur", function () {
+      setTimeout(function () {
+        if (document.activeElement !== pwBtn) {
+          var meta = ROLE_META[currentRole()];
+          setMascot("idle", meta.greeting[0], meta.greeting[1]);
+        }
+      }, 80);
+    });
+
     pwBtn.addEventListener("click", function () {
       var show = pw.type === "password";
       pw.type = show ? "text" : "password";
       pwBtn.setAttribute("aria-pressed", String(show));
+      pwBtn.classList.toggle("is-peeking", show);
       pwBtn.setAttribute("aria-label", show ? t("Hide password", "പാസ്‌വേഡ് മറയ്ക്കുക") : t("Show password", "പാസ്‌വേഡ് കാണിക്കുക"));
-      pwBtn.innerHTML = '<i data-lucide="' + (show ? "eye-off" : "eye") + '" aria-hidden="true"></i>'; icons();
+      syncPwMascot();
     });
     var forgot = $("[data-forgot]"), panel = $("[data-forgot-panel]");
     forgot.addEventListener("click", function (e) { e.preventDefault(); panel.hidden = !panel.hidden; });
@@ -77,7 +297,7 @@
     function validate(input) {
       if (input.value.trim()) { setErr(input, ""); return null; }
       var msg = input.id === "username"
-        ? t("Enter your username. You'll find it on the slip from your school.", "നിങ്ങളുടെ ഉപയോക്തൃനാമം നൽകുക. സ്കൂളിൽ നിന്ന് കിട്ടിയ സ്ലിപ്പിൽ ഇതുണ്ട്.")
+        ? t("Enter your email or username.", "നിങ്ങളുടെ ഇമെയിൽ അല്ലെങ്കിൽ ഉപയോക്തൃനാമം നൽകുക.")
         : t("Enter your password.", "പാസ്‌വേഡ് നൽകുക.");
       setErr(input, msg); return { id: input.id, msg: msg };
     }
@@ -86,37 +306,97 @@
       el.addEventListener("blur", function () { if (el.getAttribute("aria-invalid") === "true") validate(el); });
       el.addEventListener("input", function () { if (el.getAttribute("aria-invalid") === "true" && el.value.trim()) setErr(el, ""); });
     });
+
+    function showAuthBanner(kind, message, allowDemoFallback, role, identifier) {
+      if (!authBanner) return;
+      authBanner.className = "auth-banner " + (kind === "invalid" ? "auth-banner--invalid" : "auth-banner--network");
+      var iconName = kind === "invalid" ? "circle-alert" : "info";
+      var html = '<div class="auth-banner__row"><i data-lucide="' + iconName + '" aria-hidden="true"></i><span>' + esc(message) + "</span></div>";
+      if (allowDemoFallback) {
+        html += '<button type="button" class="auth-banner__demo" data-demo-continue>' + esc(t("Continue in local demo preview", "ലോക്കൽ ഡെമോ പ്രിവ്യൂവിൽ തുടരുക")) + "</button>";
+      }
+      authBanner.innerHTML = html;
+      icons();
+      var demoBtn = $("[data-demo-continue]", authBanner);
+      if (demoBtn) {
+        demoBtn.addEventListener("click", function () {
+          completeLogin(role, identifier);
+        });
+      }
+      authBanner.focus();
+    }
+
+    function completeLogin(role, displayName) {
+      var meta = ROLE_META[role] || ROLE_META.student;
+      setMascot("happy", "Yay! Taking you in…", "കൊള്ളാം! പോർട്ടലിലേക്ക് കടക്കാം…");
+      store("user", { name: displayName || "StarGazer_08", role: role });
+      setTimeout(function () { window.location.href = meta.dest; }, reduceMotion ? 0 : 420);
+    }
+
+    function setLoading(loading) {
+      submitBtn.disabled = loading;
+      submitBtn.classList.toggle("is-loading", loading);
+      submitLabel.textContent = loading
+        ? t("Signing in…", "ലോഗിൻ ചെയ്യുന്നു…")
+        : t("Sign in", "ലോഗിൻ ചെയ്യുക");
+    }
+
     form.addEventListener("submit", function (e) {
       e.preventDefault();
+      clearBanners();
       var errs = [validate($("#username")), validate($("#password"))].filter(Boolean);
-      var sum = $("[data-error-summary]");
       icons();
       if (errs.length) {
         sum.className = "error-summary";
         sum.innerHTML = "<h3>" + esc(t("Fix these to log in", "ലോഗിൻ ചെയ്യാൻ ഇവ ശരിയാക്കുക")) + "</h3><ul>" +
           errs.map(function (x) { return '<li><a href="#' + x.id + '">' + esc(x.msg) + "</a></li>"; }).join("") + "</ul>";
+        setMascot("error", "Oops! Check the highlighted fields.", "ക്ഷമിക്കണം! ചുവപ്പ് നിറത്തിലുള്ള ഭാഗങ്ങൾ പരിശോധിക്കുക.");
+        shakeCard();
         sum.focus();
         return;
       }
-      sum.className = ""; sum.innerHTML = "";
-      var role = (form.querySelector("[name=role]:checked") || {}).value || "student";
-      var note = $("[data-role-note]");
-      if (role !== "student") {
-        // Teacher and BRC expert views (storyboard scenes 8 and 9) are not built yet: say so instead of opening the student view.
-        note.className = "role-note";
-        var notes = {
-          teacher: t("The teacher view isn't part of this demo yet. Choose Student to explore the portal.", "ടീച്ചർ കാഴ്ച ഈ ഡെമോയിൽ ഇതുവരെ ഇല്ല. പോർട്ടൽ കാണാൻ 'വിദ്യാർത്ഥി' തിരഞ്ഞെടുക്കുക."),
-          brc: t("The BRC expert view isn't part of this demo yet. Choose Student to explore the portal.", "ബി.ആർ.സി. എക്സ്പെർട്ട് കാഴ്ച ഈ ഡെമോയിൽ ഇതുവരെ ഇല്ല. പോർട്ടൽ കാണാൻ 'വിദ്യാർത്ഥി' തിരഞ്ഞെടുക്കുക."),
-          admin: t("The admin view isn't part of this demo yet. Choose Student to explore the portal.", "അഡ്മിൻ കാഴ്ച ഈ ഡെമോയിൽ ഇതുവരെ ഇല്ല. പോർട്ടൽ കാണാൻ 'വിദ്യാർത്ഥി' തിരഞ്ഞെടുക്കുക.")
-        };
-        note.innerHTML = '<i data-lucide="construction" aria-hidden="true"></i><span>' + esc(notes[role] || notes.teacher) + "</span>";
-        icons(); note.focus(); return;
-      }
-      note.className = ""; note.innerHTML = "";
-      var btn = form.querySelector("[type=submit]");
-      btn.disabled = true; btn.innerHTML = "<span>" + esc(t("Logging in…", "ലോഗിൻ ചെയ്യുന്നു…")) + "</span>";
-      store("user", { name: user.name, role: role });
-      setTimeout(function () { window.location.href = "dashboard.html"; }, reduceMotion ? 0 : 450);
+
+      var role = currentRole();
+      var identifier = $("#username").value.trim();
+      var password = $("#password").value;
+      var endpoint = window.STREAM_AUTH_ENDPOINT || "/api/auth/login";
+
+      setLoading(true);
+      fetch(endpoint, {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        credentials: "include",
+        body: JSON.stringify({ role: role, identifier: identifier, email: identifier, username: identifier, password: password })
+      })
+        .then(function (res) {
+          if (res.ok) {
+            return res.json().catch(function () { return {}; }).then(function (data) {
+              var u = (data && data.user) || {};
+              completeLogin(normalizeRole(u.role || role), u.name || identifier);
+            });
+          }
+          setLoading(false);
+          if (res.status === 401 || res.status === 403) {
+            setMascot("error", "Hmm, that didn't match. Try again!", "വിവരങ്ങൾ ശരിയായില്ല. വീണ്ടും ശ്രമിക്കൂ!");
+            shakeCard();
+            showAuthBanner("invalid", t(
+              "Invalid credentials for this role. Check your email/username, password, and selected role.",
+              "നൽകിയ വിവരങ്ങൾ ശരിയല്ല. ഇമെയിൽ/ഉപയോക്തൃനാമം, പാസ്‌വേഡ്, തിരഞ്ഞെടുത്ത റോൾ എന്നിവ പരിശോധിക്കുക."
+            ), false, role, identifier);
+            return;
+          }
+          showAuthBanner("network", t(
+            "Authentication server is unavailable (" + res.status + "). Check that the backend is running, or preview locally.",
+            "ഓതന്റിക്കേഷൻ സെർവറുമായി ബന്ധപ്പെടാൻ കഴിയുന്നില്ല (" + res.status + "). ബാക്കെൻഡ് പ്രവർത്തിക്കുന്നുണ്ടോ എന്ന് പരിശോധിക്കുക അല്ലെങ്കിൽ ഡെമോ പ്രിവ്യൂവിൽ തുടരുക."
+          ), true, role, identifier);
+        })
+        .catch(function () {
+          setLoading(false);
+          showAuthBanner("network", t(
+            "Could not connect to the authentication server. Check your network connection or backend service.",
+            "ഓതന്റിക്കേഷൻ സെർവറുമായി ബന്ധപ്പെടാൻ കഴിഞ്ഞില്ല. നെറ്റ്‌വർക്ക് അല്ലെങ്കിൽ സെർവർ പരിശോധിക്കുക."
+          ), true, role, identifier);
+        });
     });
   }
 

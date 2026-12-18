@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Admin Dashboard — STREAM Apex Hub</title>
+  <meta name="robots" content="noindex">
+  <link rel="icon" href="../assets/logos/stream.png">
+  <link rel="stylesheet" href="../assets/css/fonts.css">
+  <link rel="stylesheet" href="../assets/css/stream.css">
+  <link rel="stylesheet" href="../assets/css/portal.css">
+</head>
+<body class="portal" data-page="admin-dashboard">
+  <a class="skip-link" href="#main" data-ml="പ്രധാന ഉള്ളടക്കത്തിലേക്ക്">Skip to main content</a>
+  <div class="app">
+    <aside class="sidebar" aria-label="Apex Hub">
+      <a class="sidebar__brand" href="admin-dashboard.html"><img src="../assets/logos/stream-light.png" alt="" width="101" height="34"><span>Apex Hub</span></a>
+      <nav aria-label="Admin portal" data-ml-aria-label="അഡ്മിൻ പോർട്ടൽ">
+        <ul class="side-nav">
+          <li><a href="admin-dashboard.html" aria-current="page"><i data-lucide="shield-check" aria-hidden="true"></i><span data-ml="അഡ്മിൻ ഡാഷ്‌ബോർഡ്">Admin dashboard</span></a></li>
+          <li><a href="leaderboard.html"><i data-lucide="trophy" aria-hidden="true"></i><span data-ml="ലീഡർബോർഡ്">Leaderboard</span></a></li>
+          <li><a href="olympiads.html"><i data-lucide="award" aria-hidden="true"></i><span data-ml="ഒളിമ്പ്യാഡുകൾ">Olympiads</span></a></li>
+        </ul>
+      </nav>
+      <div class="sidebar__foot">
+        <a href="../newsletter.html" data-ml="വാർത്താപത്രിക">Newsletter</a>
+        <a href="../index.html" data-ml="പൊതു വെബ്സൈറ്റ്">Public website</a>
+        <a href="login.html?role=admin" data-action="logout" data-ml="ലോഗ് ഔട്ട്">Log out</a>
+      </div>
+    </aside>
+
+    <div class="app__main">
+      <header class="topbar">
+        <a class="topbar__brand" href="admin-dashboard.html" aria-label="Admin dashboard"><img src="../assets/logos/stream.png" alt="" width="95" height="32"></a>
+        <p class="topbar__title" data-ml="അഡ്മിൻ ഡാഷ്‌ബോർഡ്">Admin dashboard</p>
+        <div class="topbar__actions">
+          <div class="lang-toggle" role="group" aria-label="Language" data-ml-aria-label="ഭാഷ">
+            <button type="button" data-set-lang="en" aria-pressed="true" lang="en">EN</button>
+            <button type="button" data-set-lang="ml" aria-pressed="false" lang="ml">മല</button>
+          </div>
+          <a class="avatar" href="admin-dashboard.html" aria-label="My profile" data-ml-aria-label="എന്റെ പ്രൊഫൈൽ" data-user-initial>A</a>
+        </div>
+      </header>
+      <main id="main" class="page">
+        <p class="sample-note"><i data-lucide="info" aria-hidden="true"></i><span data-ml="അഡ്മിൻ പോർട്ടൽ — ലോഗിൻ റീഡയറക്ട് സ്ഥിരീകരിച്ചു.">Admin portal — role-based login redirect active.</span></p>
+        <section class="panel panel--yellow panel--arc">
+          <div class="welcome">
+            <span class="avatar avatar--lg" aria-hidden="true" data-user-initial>A</span>
+            <div>
+              <h1><span data-ml="സ്വാഗതം,">Welcome,</span> <span data-user-name>Admin</span></h1>
+              <p data-ml="അക്കൗണ്ടുകൾ, കോഴ്സുകൾ, ഗെയിമുകൾ, വാർത്താപത്രിക എന്നിവ ഇവിടെ നിയന്ത്രിക്കാം.">Manage user accounts, courses, weekly games, and the monthly newsletter.</p>
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
+  </div>
+  <script src="../assets/js/icons.js" defer></script>
+  <script src="../assets/js/site.js" defer></script>
+  <script src="../assets/js/portal.js" defer></script>
+</body>
+</html>
